@@ -10,7 +10,8 @@
       ".",
       "-B",
       "build",
-      "-DCMAKE_BUILD_TYPE=Release"
+      "-DCMAKE_BUILD_TYPE=Release",
+      "-DCMAKE_CXX_FLAGS=-DCATCH_CONFIG_NO_POSIX_SIGNALS"
     ],
     "build": [
       "bash",
