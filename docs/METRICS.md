@@ -1,7 +1,9 @@
 # Metrics ledger
 
-This file distinguishes definitions from observations. No Phase 1 product or design-partner run has
-occurred yet, so all outcome values are **not measured**. The controlled fixture and all unit tests
+This file distinguishes definitions from observations. No Phase 1 agent (product) run or
+design-partner run has occurred yet, so the agent-funnel values below are **not measured**. The one
+real-repository run so far is the non-blinded referee audit of the 8 PerfBench human fixes, reported
+in its own section below and never mixed into agent metrics. The controlled fixture and all unit tests
 are engineering validation and are excluded. Counts will be derived from validated run manifests;
 costs will be derived from provider receipts and recorded compute duration. Estimates must never be
 mixed with observations.
@@ -25,7 +27,7 @@ mixed with observations.
 | PRs submitted | Not measured | No live submissions yet |
 | PRs merged | Not measured | No live submissions yet |
 | PerfBench cases predeclared | 8 | Catalog status only, not an outcome |
-| PerfBench cases attempted | 0 | Complete not-run observation ledger |
+| PerfBench cases attempted (blinded agent mode) | 0 | Complete not-run observation ledger; the referee audit below is not an agent run |
 | PerfBench hotspot-identification rate | Undefined (0/0) | PerfBench not run yet |
 | PerfBench valid-candidate rate | Undefined (0/0) | PerfBench not run yet |
 | PerfBench equivalent-fix recovery rate | Undefined (0/0) | PerfBench not run yet |
@@ -39,6 +41,32 @@ mixed with observations.
 
 Fixture builds and contract tests are engineering validation, not product traction, and are excluded
 from these counts.
+
+## Referee audit, Round 1 (not blinded, no LLM)
+
+PerfPilot judged each merged human fix against its parent commit on one shared Linux x86_64
+Codespace (AMD EPYC 7763, 4 vCPU), 26 Nov 2026, under rules pre-registered before any timing.
+Source: `perfbench/audit/RESULTS.md`, rebuilt from 12 evidence bundles by
+`perfbench/audit/summarize.py`. Counts use each case's final attempt unless stated.
+
+| Metric | Value | Evidence |
+|---|---:|---|
+| Cases attempted | 8 (5 distinct repositories) | `perfbench/audit/evidence/` |
+| Attempts (bundles), including failed ones | 12 | 3 retries logged in `DEVIATIONS.md` |
+| Baseline builds succeeded, first attempt | 5 / 8 | `pb-00{2,3,8}-attempt1` failed to build |
+| Baseline builds succeeded, final attempt | 8 / 8 | configuration-only flags (D1, D4, D5) |
+| Baseline test suites passed | 5 / 8 | pb-005, pb-006, pb-008 failed at baseline |
+| Benchmark harness ran at baseline | 5 / 5 reached | |
+| A/A calibration acceptable | 4 / 5 reached | pb-001 p95 50.4% |
+| Fix commits built and tested | 4 / 4 reached | |
+| Verdict: reproduced | 2 | pb-003, pb-004 |
+| Verdict: did not hold | 2 | pb-002, pb-007 |
+| Verdict: inconclusive | 0 | |
+| Verdict: A/A too noisy | 1 | pb-001 |
+| Verdict: build failed | 0 | after configuration-only retries |
+| Verdict: tests failed | 3 | pb-005, pb-006, pb-008 |
+| Compute time, all attempts | 2,560 s (about 43 min) | sum of bundle wall times; off-pipeline trial builds excluded |
+| Billed cost | Not measured (expected $0) | Runs used the GitHub Codespaces personal allowance, but no billing receipt was checked; no LLM calls were made |
 
 ## Funnel definitions
 

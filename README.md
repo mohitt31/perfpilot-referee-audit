@@ -66,7 +66,9 @@ measured.
 
 PerfPilot was built with AI coding assistance. Mohit designed the product scope, evidence standard,
 and statistical protocol, and reviewed every claim. AI-generated changes and proposals are treated
-as untrusted until they have been inspected and supported by recorded evidence.
+as untrusted until they have been inspected and supported by recorded evidence. The referee-audit
+benchmark harnesses (`perfbench/audit/harness/`) were also written with AI assistance and reviewed
+before being frozen.
 
 What has actually been run and observed:
 
