@@ -51,7 +51,7 @@ The bad-case noise is 4.1%, under the 5% we want to detect, so it's allowed to j
 sed -n '/^### candidate-001/,/Raw timing/p' /tmp/ppdemo/pb-004-attempt1/reports/evidence-report.md
 ```
 
-Point at: decision `accepted`, median speedup **0.571** (293 → 126 ns per CHECK, 2.32×), 99% CI
+Point at: decision `accepted`, median speedup **0.571** (median ns per CHECK 293 → 126; median pair ratio 0.429, so 2.33×), 99% CI
 **[0.568, 0.574]**, adjusted p **9.99990e-06** (the floor of the 100,000-permutation test). Say:
 *"Fifty randomized pairs, faster in all fifty, and the whole interval is far above 5%. Accepted. The
 author claimed 1.63×."*
