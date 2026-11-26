@@ -1,0 +1,57 @@
+{
+  "repository": {
+    "url": "https://github.com/simdjson/simdjson",
+    "commit": "6d7c77ddc10c57a6fa13828244415c9c666bf0b5"
+  },
+  "recipe": {
+    "configure": [
+      "cmake",
+      "-S",
+      ".",
+      "-B",
+      "build",
+      "-DCMAKE_BUILD_TYPE=Release"
+    ],
+    "build": [
+      "bash",
+      "-c",
+      "cmake --build build --parallel 4 && mkdir -p pp-audit && g++ -O3 -DNDEBUG -std=c++17 -I include -I src -I /workspaces/perfpilot/perfbench/audit/harness /workspaces/perfpilot/perfbench/audit/harness/pb-002-simdjson-get-double.cpp src/simdjson.cpp -pthread -o pp-audit/pp_bench"
+    ],
+    "test": [
+      "ctest",
+      "--test-dir",
+      "build",
+      "--output-on-failure"
+    ],
+    "benchmark": [
+      "taskset",
+      "-c",
+      "3",
+      "./pp-audit/pp_bench"
+    ]
+  },
+  "benchmark_name": "simdjson_numbers_scan",
+  "benchmark_unit": "nanoseconds",
+  "benchmark_provenance": "owner_approved_generated",
+  "lower_is_better": true,
+  "statistical_policy": {
+    "design": "randomized_paired_blocks",
+    "test": "paired_permutation",
+    "alpha": 0.01,
+    "multiple_testing_correction": "holm",
+    "confidence_level": 0.99,
+    "bootstrap_resamples": 10000,
+    "minimum_pairs": 15,
+    "maximum_pairs": 50,
+    "minimum_effect_fraction": 0.05,
+    "warmup_iterations": 5,
+    "random_seed": 20261001
+  },
+  "resource_limits": {
+    "cpu_count": 4,
+    "memory_bytes": 16106127360,
+    "process_count": 1024,
+    "disk_bytes": 21474836480,
+    "wall_time_seconds": 3600
+  }
+}

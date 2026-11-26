@@ -1,0 +1,21 @@
+{
+  "note": "Referee audit references. NOT blinded: fix commits come from the PerfBench answer key. Claimed numbers are quoted from the linked PRs and were measured by the PR authors on their own machines.",
+  "cases": [
+    {"case_id": "pb-001", "fix_commit": "8029bf955cabed62d6b80501c4a2bc7b6b4b90f2", "reference_url": "https://github.com/fmtlib/fmt/pull/2477", "title": "Fix copy_str performance 2",
+     "claimed": "no number claimed (discussion moved from https://github.com/fmtlib/fmt/pull/2475)", "claimed_time_reduction": null},
+    {"case_id": "pb-002", "fix_commit": "326c175dcb07f1bc0c2adc55d8efe19fed8f9ea6", "reference_url": "https://github.com/simdjson/simdjson/pull/719", "title": "Massive performance boost for get<double>.",
+     "claimed": "numbers_scan 28986 ns -> 23594 ns (1.23x, author's machine, Google Benchmark)", "claimed_time_reduction": 0.186},
+    {"case_id": "pb-003", "fix_commit": "befa6423be153fd468f4c3e5130009301b288749", "reference_url": "https://github.com/simdjson/simdjson/pull/721", "title": "This massively improves the performance of tight loops relying on a type() call.",
+     "claimed": "numbers_type_scan 83977 ns -> 31775 ns (2.64x, author's machine)", "claimed_time_reduction": 0.622},
+    {"case_id": "pb-004", "fix_commit": "dcab8a59716d785ad2ed8512a35f27b671ae1b20", "reference_url": "https://github.com/catchorg/Catch2/pull/937", "title": "Performance improvement in AssertionInfo.",
+     "claimed": "10,000,000 CHECKs: 9.8 s -> 6.0 s (1.63x, gcc -O3, author's machine)", "claimed_time_reduction": 0.388},
+    {"case_id": "pb-005", "fix_commit": "c443afcca01dababeb9f2e59675c3b290c80a749", "reference_url": "https://github.com/catchorg/Catch2/pull/1104", "title": "Performance improvement",
+     "claimed": "author's test run 2m51.1s -> 1m15.7s (2.26x, whole test program, workload not published)", "claimed_time_reduction": 0.558},
+    {"case_id": "pb-006", "fix_commit": "505d2f897748ece76f2b7364591b6b3b118e0293", "reference_url": "https://github.com/catchorg/Catch2/pull/1107", "title": "performance improvements",
+     "claimed": "author's test run 44.9 s -> 25.6 s (1.76x, two changes combined, workload not published)", "claimed_time_reduction": 0.431},
+    {"case_id": "pb-007", "fix_commit": "1d74f1d7c9a3e0edbfeda9eefcf51995dbf6b3d2", "reference_url": "https://github.com/gabime/spdlog/pull/196", "title": "Performance improvement of stdout sink",
+     "claimed": "fwrite vs std::cout.write microbenchmark (not through spdlog): 2926 ms -> 90 ms, 'more than 28x' (Windows 10, VS2015)", "claimed_time_reduction": 0.969},
+    {"case_id": "pb-008", "fix_commit": "daeb48b01a37008e8992e0d0643ca92ea345a46c", "reference_url": "https://github.com/nlohmann/json/pull/1411", "title": "Improve dump_integer performance",
+     "claimed": "Dump/small_signed_ints 31.5 ms -> 25.0 ms (1.26x); '~1.5x' overall on the author's Linux VM, clang 6", "claimed_time_reduction": 0.205}
+  ]
+}
