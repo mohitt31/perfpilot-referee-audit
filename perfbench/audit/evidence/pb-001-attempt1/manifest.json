@@ -1,0 +1,3850 @@
+{
+  "artifacts": [
+    {
+      "artifact_id": "source-clone.stdout",
+      "description": "Standard output for Clone repository without checking out a moving branch",
+      "media_type": "text/plain",
+      "path": "artifacts/source-clone-stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "source-clone.stderr",
+      "description": "Standard error for Clone repository without checking out a moving branch",
+      "media_type": "text/plain",
+      "path": "artifacts/source-clone-stderr.log",
+      "sha256": "3c2dd9f3b65192418064d5bd30942df68edc7d48d014f227e269a08ab26d6f5f",
+      "size_bytes": 25
+    },
+    {
+      "artifact_id": "source-checkout.stdout",
+      "description": "Standard output for Check out the exact requested commit in detached mode",
+      "media_type": "text/plain",
+      "path": "artifacts/source-checkout-stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "source-checkout.stderr",
+      "description": "Standard error for Check out the exact requested commit in detached mode",
+      "media_type": "text/plain",
+      "path": "artifacts/source-checkout-stderr.log",
+      "sha256": "22e48cdbed00b247f4d24dbd24a05f973dd491e37579461584bafc29986e79d2",
+      "size_bytes": 53
+    },
+    {
+      "artifact_id": "source-identity.stdout",
+      "description": "Standard output for Verify checked-out commit identity",
+      "media_type": "text/plain",
+      "path": "artifacts/source-identity-stdout.log",
+      "sha256": "70089c19cd5bda98a4afeea12b40551515f14d927f29d1a2c1e5afd4d8867490",
+      "size_bytes": 41
+    },
+    {
+      "artifact_id": "source-identity.stderr",
+      "description": "Standard error for Verify checked-out commit identity",
+      "media_type": "text/plain",
+      "path": "artifacts/source-identity-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "source-cleanliness.stdout",
+      "description": "Standard output for Verify the pinned source starts without tracked or untracked changes",
+      "media_type": "text/plain",
+      "path": "artifacts/source-cleanliness-stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "source-cleanliness.stderr",
+      "description": "Standard error for Verify the pinned source starts without tracked or untracked changes",
+      "media_type": "text/plain",
+      "path": "artifacts/source-cleanliness-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "baseline-configure.stdout",
+      "description": "Standard output for Configure the baseline build",
+      "media_type": "text/plain",
+      "path": "artifacts/baseline-configure-stdout.log",
+      "sha256": "41d3e108391c1a2a55824a11746d29f7927313d517cf84c7e46e79102bad25cb",
+      "size_bytes": 1281
+    },
+    {
+      "artifact_id": "baseline-configure.stderr",
+      "description": "Standard error for Configure the baseline build",
+      "media_type": "text/plain",
+      "path": "artifacts/baseline-configure-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "baseline-build.stdout",
+      "description": "Standard output for Build the baseline from the clean configuration",
+      "media_type": "text/plain",
+      "path": "artifacts/baseline-build-stdout.log",
+      "sha256": "0b5ef9df6ced4da62683bcbd71481bbddd8da0683db27a43c3bb5c648b6e2c28",
+      "size_bytes": 4517
+    },
+    {
+      "artifact_id": "baseline-build.stderr",
+      "description": "Standard error for Build the baseline from the clean configuration",
+      "media_type": "text/plain",
+      "path": "artifacts/baseline-build-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "baseline-test.stdout",
+      "description": "Standard output for Run the configured baseline test suite",
+      "media_type": "text/plain",
+      "path": "artifacts/baseline-test-stdout.log",
+      "sha256": "6877c885702b9631115b36549e819e12f2e70116df112189e826b0628960efb4",
+      "size_bytes": 2064
+    },
+    {
+      "artifact_id": "baseline-test.stderr",
+      "description": "Standard error for Run the configured baseline test suite",
+      "media_type": "text/plain",
+      "path": "artifacts/baseline-test-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "baseline-benchmark.stdout",
+      "description": "Standard output for Reproduce the configured existing baseline benchmark",
+      "media_type": "text/plain",
+      "path": "artifacts/baseline-benchmark-stdout.log",
+      "sha256": "36414e4062b141f4b52a773d095c10ace4a3f292f52968b9cc8f2871b55d1b1d",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "baseline-benchmark.stderr",
+      "description": "Standard error for Reproduce the configured existing baseline benchmark",
+      "media_type": "text/plain",
+      "path": "artifacts/baseline-benchmark-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-warmup-001.stdout",
+      "description": "Standard output for Warm up the baseline before A/A calibration",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-warmup-001-stdout.log",
+      "sha256": "0e1eb58afc2752c3bb7a972fc250c46ea930536b7a8aede8ccc21974dc7797e9",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-warmup-001.stderr",
+      "description": "Standard error for Warm up the baseline before A/A calibration",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-warmup-001-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-warmup-002.stdout",
+      "description": "Standard output for Warm up the baseline before A/A calibration",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-warmup-002-stdout.log",
+      "sha256": "20afbc8cf62d05a6c025f2927a73781ad696f2ee3b38d363a4eaa2a136df6763",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-warmup-002.stderr",
+      "description": "Standard error for Warm up the baseline before A/A calibration",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-warmup-002-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-warmup-003.stdout",
+      "description": "Standard output for Warm up the baseline before A/A calibration",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-warmup-003-stdout.log",
+      "sha256": "5f6f6245e8694dd5809dc8c28de8498b5c234d24564a8feed0e5ce8020ee57fe",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-warmup-003.stderr",
+      "description": "Standard error for Warm up the baseline before A/A calibration",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-warmup-003-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-warmup-004.stdout",
+      "description": "Standard output for Warm up the baseline before A/A calibration",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-warmup-004-stdout.log",
+      "sha256": "fe08e13dccd2800e7520ebf59c3e01c2ea125dfc3307c82f877e8053770f2d50",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-warmup-004.stderr",
+      "description": "Standard error for Warm up the baseline before A/A calibration",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-warmup-004-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-warmup-005.stdout",
+      "description": "Standard output for Warm up the baseline before A/A calibration",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-warmup-005-stdout.log",
+      "sha256": "36bd48fbbb19eaceb006d2981a85f183bbd42232fcefbf194b241a45a8119c84",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-warmup-005.stderr",
+      "description": "Standard error for Warm up the baseline before A/A calibration",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-warmup-005-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-001-b.stdout",
+      "description": "Standard output for A/A calibration pair 1, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-001-b-stdout.log",
+      "sha256": "2ea6c67ba139b754ca4fca29c1c1a0f9e10fb3b501c3445ecdfbafa6fbfad02f",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-001-b.stderr",
+      "description": "Standard error for A/A calibration pair 1, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-001-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-001-a.stdout",
+      "description": "Standard output for A/A calibration pair 1, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-001-a-stdout.log",
+      "sha256": "009fb1f5564e22ffaae6d91a4a17f33870b5d1eb0e1ef3c8b46d9d93877e8dda",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-001-a.stderr",
+      "description": "Standard error for A/A calibration pair 1, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-001-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-002-a.stdout",
+      "description": "Standard output for A/A calibration pair 2, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-002-a-stdout.log",
+      "sha256": "dcd180470479d752c4adfcf2d08ea967522b2ad96ad279e8a4e6d2872d6bd974",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-002-a.stderr",
+      "description": "Standard error for A/A calibration pair 2, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-002-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-002-b.stdout",
+      "description": "Standard output for A/A calibration pair 2, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-002-b-stdout.log",
+      "sha256": "d91a5e297b896e048e72be6f613e979af3a2710a8fb86a65327da6731c2187f4",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-002-b.stderr",
+      "description": "Standard error for A/A calibration pair 2, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-002-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-003-a.stdout",
+      "description": "Standard output for A/A calibration pair 3, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-003-a-stdout.log",
+      "sha256": "e6594669c217adbcaac324c6dc716ad41d8c5b0dd8a436fc8d531ac04d93765e",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-003-a.stderr",
+      "description": "Standard error for A/A calibration pair 3, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-003-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-003-b.stdout",
+      "description": "Standard output for A/A calibration pair 3, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-003-b-stdout.log",
+      "sha256": "5a30ade2680a1b39e81a45ec419de3d08456038dd5bc4078ea03d9a7aaf04122",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-003-b.stderr",
+      "description": "Standard error for A/A calibration pair 3, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-003-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-004-a.stdout",
+      "description": "Standard output for A/A calibration pair 4, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-004-a-stdout.log",
+      "sha256": "0ebac9b31cb84b95214c8f87f55e25eb5b861ed68a8d156f919ba5733fe03630",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-004-a.stderr",
+      "description": "Standard error for A/A calibration pair 4, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-004-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-004-b.stdout",
+      "description": "Standard output for A/A calibration pair 4, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-004-b-stdout.log",
+      "sha256": "9654f2ee6ea358a2967e313e146a10cb81846694075e2014a3d78450e2a90c8d",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-004-b.stderr",
+      "description": "Standard error for A/A calibration pair 4, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-004-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-005-b.stdout",
+      "description": "Standard output for A/A calibration pair 5, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-005-b-stdout.log",
+      "sha256": "595fa518099fc550efaaec02871b4c496d80d62cc3d4d73f5c37c3c54d35a3bb",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-005-b.stderr",
+      "description": "Standard error for A/A calibration pair 5, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-005-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-005-a.stdout",
+      "description": "Standard output for A/A calibration pair 5, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-005-a-stdout.log",
+      "sha256": "df68d16de71df31a5b4113a67f3ac10f02a642f19db13cac0939e17e37303484",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-005-a.stderr",
+      "description": "Standard error for A/A calibration pair 5, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-005-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-006-b.stdout",
+      "description": "Standard output for A/A calibration pair 6, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-006-b-stdout.log",
+      "sha256": "91f0cc1296fb962d84926dba7fe06ec7cd3a1884c2206de4b83956468f14e3c9",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-006-b.stderr",
+      "description": "Standard error for A/A calibration pair 6, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-006-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-006-a.stdout",
+      "description": "Standard output for A/A calibration pair 6, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-006-a-stdout.log",
+      "sha256": "102cf22127bbf6c0f4569ce92707189a35e30f2a8826a96f9ffd394fa3caf64d",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-006-a.stderr",
+      "description": "Standard error for A/A calibration pair 6, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-006-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-007-b.stdout",
+      "description": "Standard output for A/A calibration pair 7, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-007-b-stdout.log",
+      "sha256": "ddd5989adbbee8750236266f42d7e6e7eac634b663f880a9471bc1d6f31ff784",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-007-b.stderr",
+      "description": "Standard error for A/A calibration pair 7, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-007-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-007-a.stdout",
+      "description": "Standard output for A/A calibration pair 7, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-007-a-stdout.log",
+      "sha256": "545b2de034000b373da83dc1f1003276251ea09ad7792324bd850b1c9c1d202c",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-007-a.stderr",
+      "description": "Standard error for A/A calibration pair 7, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-007-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-008-b.stdout",
+      "description": "Standard output for A/A calibration pair 8, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-008-b-stdout.log",
+      "sha256": "1a2863bf3fe0d96c59f43ee10d4a54b875168e0e1b73c3199a63f56134b6a818",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-008-b.stderr",
+      "description": "Standard error for A/A calibration pair 8, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-008-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-008-a.stdout",
+      "description": "Standard output for A/A calibration pair 8, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-008-a-stdout.log",
+      "sha256": "e4de11609d769e53073c003d44299b9e0ef813f244b3700275bf07ecf1ea0aa4",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-008-a.stderr",
+      "description": "Standard error for A/A calibration pair 8, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-008-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-009-b.stdout",
+      "description": "Standard output for A/A calibration pair 9, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-009-b-stdout.log",
+      "sha256": "122b90399ea49834b5fc7a7756643495f21ac81a47c235fe652940d5bc778883",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-009-b.stderr",
+      "description": "Standard error for A/A calibration pair 9, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-009-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-009-a.stdout",
+      "description": "Standard output for A/A calibration pair 9, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-009-a-stdout.log",
+      "sha256": "a96a239caa072147cf175a41b9db81420ec1b4169367298270588d3f08e6579c",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-009-a.stderr",
+      "description": "Standard error for A/A calibration pair 9, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-009-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-010-b.stdout",
+      "description": "Standard output for A/A calibration pair 10, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-010-b-stdout.log",
+      "sha256": "997c7c8249f3a543c674d145e38f4cfcb0718f66759826808faf79f3643403e2",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-010-b.stderr",
+      "description": "Standard error for A/A calibration pair 10, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-010-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-010-a.stdout",
+      "description": "Standard output for A/A calibration pair 10, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-010-a-stdout.log",
+      "sha256": "fa78a50dc8466f2984976a3d7401b166f112da3c1d6f64142d40c034b81e0338",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-010-a.stderr",
+      "description": "Standard error for A/A calibration pair 10, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-010-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-011-b.stdout",
+      "description": "Standard output for A/A calibration pair 11, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-011-b-stdout.log",
+      "sha256": "f18cb6fbdf8746e91d9db62352c835a4a4448492ffd08ff155b4a35660c9aa92",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-011-b.stderr",
+      "description": "Standard error for A/A calibration pair 11, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-011-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-011-a.stdout",
+      "description": "Standard output for A/A calibration pair 11, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-011-a-stdout.log",
+      "sha256": "a2f0a127b6ad65337e3cdb8f7e42c22f8e9e3c22865060b0fc7ce7212db1fe36",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-011-a.stderr",
+      "description": "Standard error for A/A calibration pair 11, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-011-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-012-a.stdout",
+      "description": "Standard output for A/A calibration pair 12, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-012-a-stdout.log",
+      "sha256": "80986bfdd69bf53a9a4afdf395132d79ffba8e579a9ec876b9a95cfaecafeeda",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-012-a.stderr",
+      "description": "Standard error for A/A calibration pair 12, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-012-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-012-b.stdout",
+      "description": "Standard output for A/A calibration pair 12, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-012-b-stdout.log",
+      "sha256": "b9ca1321e0928aebc2ae8688ff119a0337b384cce68579b9c434db124208adb8",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-012-b.stderr",
+      "description": "Standard error for A/A calibration pair 12, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-012-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-013-a.stdout",
+      "description": "Standard output for A/A calibration pair 13, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-013-a-stdout.log",
+      "sha256": "44e5299a37bae1d1c2d0e17c3b1f1ec5e133eb6da99c0ee3e923f1c9c6dade19",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-013-a.stderr",
+      "description": "Standard error for A/A calibration pair 13, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-013-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-013-b.stdout",
+      "description": "Standard output for A/A calibration pair 13, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-013-b-stdout.log",
+      "sha256": "450bb5a899ffac8a31db011b97990d7aa7baf6e55ceb50e7cdb0a92cd752f287",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-013-b.stderr",
+      "description": "Standard error for A/A calibration pair 13, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-013-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-014-b.stdout",
+      "description": "Standard output for A/A calibration pair 14, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-014-b-stdout.log",
+      "sha256": "6449f18a99870ce377837510e62b35fc421e399b84e86e6fae17d5399e443af4",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-014-b.stderr",
+      "description": "Standard error for A/A calibration pair 14, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-014-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-014-a.stdout",
+      "description": "Standard output for A/A calibration pair 14, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-014-a-stdout.log",
+      "sha256": "f51497f64400b4068330416ec79826e683174e2bd6625a13dae344a88cf13442",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-014-a.stderr",
+      "description": "Standard error for A/A calibration pair 14, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-014-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-015-a.stdout",
+      "description": "Standard output for A/A calibration pair 15, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-015-a-stdout.log",
+      "sha256": "bf3de8f00da751597bdbddcdf02bf9bca08ab902d631606d30a1e2b391c2f171",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-015-a.stderr",
+      "description": "Standard error for A/A calibration pair 15, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-015-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-015-b.stdout",
+      "description": "Standard output for A/A calibration pair 15, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-015-b-stdout.log",
+      "sha256": "3326692da5a3402193d4366dee87c101bc833e66f904eb65b869cd216021e881",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-015-b.stderr",
+      "description": "Standard error for A/A calibration pair 15, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-015-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-016-b.stdout",
+      "description": "Standard output for A/A calibration pair 16, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-016-b-stdout.log",
+      "sha256": "88d4f40b0b89a8e5657b9f823f1f008bd1be311e54e2750e7b1048d48a5acec2",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-016-b.stderr",
+      "description": "Standard error for A/A calibration pair 16, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-016-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-016-a.stdout",
+      "description": "Standard output for A/A calibration pair 16, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-016-a-stdout.log",
+      "sha256": "974e549f5f3d8a8a6b75d34af26337aa9843b71f1f1625d46a72bbd9b92bc3e3",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-016-a.stderr",
+      "description": "Standard error for A/A calibration pair 16, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-016-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-017-a.stdout",
+      "description": "Standard output for A/A calibration pair 17, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-017-a-stdout.log",
+      "sha256": "f58b116724d27ed8245af9d146f991c322e02b58ad1fe591424162621bf74722",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-017-a.stderr",
+      "description": "Standard error for A/A calibration pair 17, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-017-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-017-b.stdout",
+      "description": "Standard output for A/A calibration pair 17, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-017-b-stdout.log",
+      "sha256": "b3cf07b6338f8d3fd00ff0d6d3cf29799d1802abae98469fbfce3a56236e4e3d",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-017-b.stderr",
+      "description": "Standard error for A/A calibration pair 17, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-017-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-018-a.stdout",
+      "description": "Standard output for A/A calibration pair 18, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-018-a-stdout.log",
+      "sha256": "407919ee5a1c3816d69109361507f2a96d9d0ac0e106c7ec2370c235aa0b2947",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-018-a.stderr",
+      "description": "Standard error for A/A calibration pair 18, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-018-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-018-b.stdout",
+      "description": "Standard output for A/A calibration pair 18, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-018-b-stdout.log",
+      "sha256": "2ea6dbccf8cd861aa77580ff4f12d39b4086b6573361bac0d329bfa0eb574ab5",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-018-b.stderr",
+      "description": "Standard error for A/A calibration pair 18, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-018-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-019-a.stdout",
+      "description": "Standard output for A/A calibration pair 19, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-019-a-stdout.log",
+      "sha256": "5d8ed0f9488fcb4ab6f7606650149c21077ce460acd4d89fa8d7136cfb6dd064",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-019-a.stderr",
+      "description": "Standard error for A/A calibration pair 19, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-019-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-019-b.stdout",
+      "description": "Standard output for A/A calibration pair 19, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-019-b-stdout.log",
+      "sha256": "157212215a02aec4e7c0015b81b1d303b282b1d6e6baabc10cbf6a2b685bc848",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-019-b.stderr",
+      "description": "Standard error for A/A calibration pair 19, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-019-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-020-b.stdout",
+      "description": "Standard output for A/A calibration pair 20, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-020-b-stdout.log",
+      "sha256": "5ae22d8c65630e5c6b1554ae703f4412656e50fd5d4a501aa36f59727ac602a8",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-020-b.stderr",
+      "description": "Standard error for A/A calibration pair 20, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-020-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-020-a.stdout",
+      "description": "Standard output for A/A calibration pair 20, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-020-a-stdout.log",
+      "sha256": "7aaaf84aa4e9e357e08cb41b5999c86d89bc5d50c034c717bc6cd9e65ae464cb",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-020-a.stderr",
+      "description": "Standard error for A/A calibration pair 20, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-020-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-021-a.stdout",
+      "description": "Standard output for A/A calibration pair 21, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-021-a-stdout.log",
+      "sha256": "8eba0b8fb886a6a63c57f381a9ed5ec4ae535fe1fbcd3d6cbf2ae49c27e267a2",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-021-a.stderr",
+      "description": "Standard error for A/A calibration pair 21, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-021-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-021-b.stdout",
+      "description": "Standard output for A/A calibration pair 21, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-021-b-stdout.log",
+      "sha256": "9fa1745bde6ba855faf9183eb289008352ab3603dba0fdccd2788862c8ec3b9b",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-021-b.stderr",
+      "description": "Standard error for A/A calibration pair 21, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-021-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-022-b.stdout",
+      "description": "Standard output for A/A calibration pair 22, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-022-b-stdout.log",
+      "sha256": "ddf9c02191ba1db26eccccc1f6c2a2f31b430a585cbbea3e2c778c51df740ed3",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-022-b.stderr",
+      "description": "Standard error for A/A calibration pair 22, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-022-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-022-a.stdout",
+      "description": "Standard output for A/A calibration pair 22, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-022-a-stdout.log",
+      "sha256": "417aaec23ac10194d92eca021c3e3d18c9a7e37ca7ccf335af6d4db20a878059",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-022-a.stderr",
+      "description": "Standard error for A/A calibration pair 22, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-022-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-023-b.stdout",
+      "description": "Standard output for A/A calibration pair 23, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-023-b-stdout.log",
+      "sha256": "94cc92c915f480955e2b78178456e822239668bddf871dab82e9008155d7f081",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-023-b.stderr",
+      "description": "Standard error for A/A calibration pair 23, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-023-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-023-a.stdout",
+      "description": "Standard output for A/A calibration pair 23, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-023-a-stdout.log",
+      "sha256": "6230b15c682f09c8e40f751256e36e1b561d7d0b202a5af099ca0c409cf81643",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-023-a.stderr",
+      "description": "Standard error for A/A calibration pair 23, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-023-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-024-b.stdout",
+      "description": "Standard output for A/A calibration pair 24, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-024-b-stdout.log",
+      "sha256": "4b9651509a9fd676e50d93816d04530b550f1fdad1fca07fff250b0222eecc32",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-024-b.stderr",
+      "description": "Standard error for A/A calibration pair 24, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-024-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-024-a.stdout",
+      "description": "Standard output for A/A calibration pair 24, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-024-a-stdout.log",
+      "sha256": "26a8d3a37672d2606140ec102d11b528f0bd416023b05f7da83e1620bae33a26",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-024-a.stderr",
+      "description": "Standard error for A/A calibration pair 24, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-024-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-025-a.stdout",
+      "description": "Standard output for A/A calibration pair 25, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-025-a-stdout.log",
+      "sha256": "5460a35e05cd8a73b9ee38210b464fc7bbf65a879805ba6d3dfe5c2c93c144cd",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-025-a.stderr",
+      "description": "Standard error for A/A calibration pair 25, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-025-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-025-b.stdout",
+      "description": "Standard output for A/A calibration pair 25, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-025-b-stdout.log",
+      "sha256": "8ed54d98084b6d4ef1c4ff104880d57e86c3b48b4026885a9317e2c8baf9099a",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-025-b.stderr",
+      "description": "Standard error for A/A calibration pair 25, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-025-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-026-a.stdout",
+      "description": "Standard output for A/A calibration pair 26, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-026-a-stdout.log",
+      "sha256": "c0eba56e812b7b0a8d58b15e0eb1c0300ef4d599b33f41b787541fef9ec4a717",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-026-a.stderr",
+      "description": "Standard error for A/A calibration pair 26, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-026-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-026-b.stdout",
+      "description": "Standard output for A/A calibration pair 26, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-026-b-stdout.log",
+      "sha256": "64ea7008dc5c8ddf16605c29858c46895c9a48c0dcbd42ceaa40a7aef9008c10",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-026-b.stderr",
+      "description": "Standard error for A/A calibration pair 26, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-026-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-027-a.stdout",
+      "description": "Standard output for A/A calibration pair 27, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-027-a-stdout.log",
+      "sha256": "752751e6752d835649cd089092112893e14aef0d8405941c0f6a0b91ee37b191",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-027-a.stderr",
+      "description": "Standard error for A/A calibration pair 27, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-027-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-027-b.stdout",
+      "description": "Standard output for A/A calibration pair 27, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-027-b-stdout.log",
+      "sha256": "c97ab0ba254c0270ce785bfa6b11a25befa60eca9bd2986376263c0b02d83666",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-027-b.stderr",
+      "description": "Standard error for A/A calibration pair 27, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-027-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-028-b.stdout",
+      "description": "Standard output for A/A calibration pair 28, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-028-b-stdout.log",
+      "sha256": "14fc62ec95b983757bc08e8f109e120390db641217fe1d24380cccb6755bba55",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-028-b.stderr",
+      "description": "Standard error for A/A calibration pair 28, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-028-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-028-a.stdout",
+      "description": "Standard output for A/A calibration pair 28, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-028-a-stdout.log",
+      "sha256": "11007458ece14b03f602775e9abea7a6b6a24c339274a1ca216d1b461dde9096",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-028-a.stderr",
+      "description": "Standard error for A/A calibration pair 28, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-028-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-029-a.stdout",
+      "description": "Standard output for A/A calibration pair 29, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-029-a-stdout.log",
+      "sha256": "d11947dcb8ca6737ef85ac4cb73fb41e65b544c4aa9d3c18a4f6d56d96a60e8b",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-029-a.stderr",
+      "description": "Standard error for A/A calibration pair 29, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-029-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-029-b.stdout",
+      "description": "Standard output for A/A calibration pair 29, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-029-b-stdout.log",
+      "sha256": "4c1ebd121941c2eca662ca303ac80a3f19b9ce9f8958bfd432e0e4ea961c654e",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-029-b.stderr",
+      "description": "Standard error for A/A calibration pair 29, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-029-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-030-a.stdout",
+      "description": "Standard output for A/A calibration pair 30, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-030-a-stdout.log",
+      "sha256": "623c7169c3e1920afce7647443a3d1d61cab1eb264a4c4c4eb9870a1a26f02e9",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-030-a.stderr",
+      "description": "Standard error for A/A calibration pair 30, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-030-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-030-b.stdout",
+      "description": "Standard output for A/A calibration pair 30, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-030-b-stdout.log",
+      "sha256": "e02acbc55c457163559f2416d827fbd92b25931f8287edf3c820c32f1dd1a562",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-030-b.stderr",
+      "description": "Standard error for A/A calibration pair 30, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-030-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-031-b.stdout",
+      "description": "Standard output for A/A calibration pair 31, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-031-b-stdout.log",
+      "sha256": "06e9dc6ea69637a031979bf9ed32ea609b7a264368bd8f3f04c0a7ff13e494da",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-031-b.stderr",
+      "description": "Standard error for A/A calibration pair 31, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-031-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-031-a.stdout",
+      "description": "Standard output for A/A calibration pair 31, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-031-a-stdout.log",
+      "sha256": "181bd0c2f39182646c1ab2d701e317749cfb9734047b260220ac576a509dab9e",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-031-a.stderr",
+      "description": "Standard error for A/A calibration pair 31, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-031-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-032-a.stdout",
+      "description": "Standard output for A/A calibration pair 32, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-032-a-stdout.log",
+      "sha256": "68ed01c927f638e006cb4c656a72187d30237dd6ff6d1768580d1646305db255",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-032-a.stderr",
+      "description": "Standard error for A/A calibration pair 32, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-032-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-032-b.stdout",
+      "description": "Standard output for A/A calibration pair 32, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-032-b-stdout.log",
+      "sha256": "ec8a849cf6ad4efa21737b57ab70775726be634e7bfa15bba7bd8c1b7008385d",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-032-b.stderr",
+      "description": "Standard error for A/A calibration pair 32, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-032-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-033-a.stdout",
+      "description": "Standard output for A/A calibration pair 33, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-033-a-stdout.log",
+      "sha256": "5a7d02080fee6264c780e66f866fe6a60235ed86e752f47da55f59b57dba3cde",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-033-a.stderr",
+      "description": "Standard error for A/A calibration pair 33, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-033-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-033-b.stdout",
+      "description": "Standard output for A/A calibration pair 33, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-033-b-stdout.log",
+      "sha256": "315e63448c55477be33f9fb75e502734ae73316edd2e33272842df941fa39d78",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-033-b.stderr",
+      "description": "Standard error for A/A calibration pair 33, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-033-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-034-a.stdout",
+      "description": "Standard output for A/A calibration pair 34, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-034-a-stdout.log",
+      "sha256": "eae3a70623eb850b983313764b0c7cc9aa090cbb1362f6f2c03c231f06c5e02b",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-034-a.stderr",
+      "description": "Standard error for A/A calibration pair 34, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-034-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-034-b.stdout",
+      "description": "Standard output for A/A calibration pair 34, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-034-b-stdout.log",
+      "sha256": "b7b55686a7a47cf87fc6338ca6536e1d9675dff7a6fc90cc90f5e8e4dbe150d7",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-034-b.stderr",
+      "description": "Standard error for A/A calibration pair 34, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-034-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-035-b.stdout",
+      "description": "Standard output for A/A calibration pair 35, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-035-b-stdout.log",
+      "sha256": "227888a788fba93209730152f0c3ec35a0530f374fd0390fa24bba0e87c5acf7",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-035-b.stderr",
+      "description": "Standard error for A/A calibration pair 35, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-035-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-035-a.stdout",
+      "description": "Standard output for A/A calibration pair 35, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-035-a-stdout.log",
+      "sha256": "995c3dd26031208078005075797c9f951f4900c149b4f3eb874f7e29732c54c7",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-035-a.stderr",
+      "description": "Standard error for A/A calibration pair 35, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-035-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-036-b.stdout",
+      "description": "Standard output for A/A calibration pair 36, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-036-b-stdout.log",
+      "sha256": "cd32dde3b0cfbf98860226644df27111e4564b56f7f11f56737840523404fc52",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-036-b.stderr",
+      "description": "Standard error for A/A calibration pair 36, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-036-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-036-a.stdout",
+      "description": "Standard output for A/A calibration pair 36, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-036-a-stdout.log",
+      "sha256": "b33306f4c5c3416a439efe11342f55eafc49df3b7d326009f94b59628a69bcbb",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-036-a.stderr",
+      "description": "Standard error for A/A calibration pair 36, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-036-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-037-a.stdout",
+      "description": "Standard output for A/A calibration pair 37, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-037-a-stdout.log",
+      "sha256": "1952652d04d0c6fe50aa9bef5c8f8ac8361f6b19b3973be0701625ceedd29971",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-037-a.stderr",
+      "description": "Standard error for A/A calibration pair 37, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-037-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-037-b.stdout",
+      "description": "Standard output for A/A calibration pair 37, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-037-b-stdout.log",
+      "sha256": "29f621c379f060e8c5463141ad19c0ffb5ee12b3c95d572abb0e5d0db1856a0e",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-037-b.stderr",
+      "description": "Standard error for A/A calibration pair 37, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-037-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-038-a.stdout",
+      "description": "Standard output for A/A calibration pair 38, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-038-a-stdout.log",
+      "sha256": "d20d203a825b90a7ce444a1ae6bc8d101cd280beb40048a2c65c11f7c03de76f",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-038-a.stderr",
+      "description": "Standard error for A/A calibration pair 38, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-038-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-038-b.stdout",
+      "description": "Standard output for A/A calibration pair 38, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-038-b-stdout.log",
+      "sha256": "4cf4ec7d73bcfd58df8134fe4ec3173bc8639446970fc24479e1b8ee8864d576",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-038-b.stderr",
+      "description": "Standard error for A/A calibration pair 38, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-038-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-039-b.stdout",
+      "description": "Standard output for A/A calibration pair 39, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-039-b-stdout.log",
+      "sha256": "5f53d9a6011ca2d75db150cc6f7bb1bbd70181680af6ac6e5addac3e1676f48d",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-039-b.stderr",
+      "description": "Standard error for A/A calibration pair 39, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-039-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-039-a.stdout",
+      "description": "Standard output for A/A calibration pair 39, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-039-a-stdout.log",
+      "sha256": "435d0acaac8c5a1d84472227246d1ddb22342be76deba5a4eef2e320f0196c6d",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-039-a.stderr",
+      "description": "Standard error for A/A calibration pair 39, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-039-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-040-a.stdout",
+      "description": "Standard output for A/A calibration pair 40, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-040-a-stdout.log",
+      "sha256": "458dd729b232824545c5c0bd675bc8ea248124e5edbbc847d2202f9a6e5998ad",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-040-a.stderr",
+      "description": "Standard error for A/A calibration pair 40, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-040-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-040-b.stdout",
+      "description": "Standard output for A/A calibration pair 40, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-040-b-stdout.log",
+      "sha256": "3ee047be8a1af70771794e639ce136aa3534003b151fe612be966e3d47fe8a55",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-040-b.stderr",
+      "description": "Standard error for A/A calibration pair 40, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-040-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-041-b.stdout",
+      "description": "Standard output for A/A calibration pair 41, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-041-b-stdout.log",
+      "sha256": "055e4e15df583aca42efe7eedb2e38fbdc3b5b5f09ab19f49601c4c67d543d26",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-041-b.stderr",
+      "description": "Standard error for A/A calibration pair 41, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-041-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-041-a.stdout",
+      "description": "Standard output for A/A calibration pair 41, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-041-a-stdout.log",
+      "sha256": "7e021f5e61ef48dcab1d89d606872b10b0e13bb06cce118e3740b3fa7076eddd",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-041-a.stderr",
+      "description": "Standard error for A/A calibration pair 41, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-041-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-042-a.stdout",
+      "description": "Standard output for A/A calibration pair 42, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-042-a-stdout.log",
+      "sha256": "e50731fc29e186201796b8937ae82cc6e0d4342e36dff5a14b5ddcf9a1589be3",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-042-a.stderr",
+      "description": "Standard error for A/A calibration pair 42, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-042-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-042-b.stdout",
+      "description": "Standard output for A/A calibration pair 42, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-042-b-stdout.log",
+      "sha256": "0d4d53e687063427bd1222eb507466820bdd45463005e3c33d7958c7195b91b5",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-042-b.stderr",
+      "description": "Standard error for A/A calibration pair 42, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-042-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-043-b.stdout",
+      "description": "Standard output for A/A calibration pair 43, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-043-b-stdout.log",
+      "sha256": "de37dcc99772f6bad1f9794be1b314ff0875bfc2a9048c275eb9254a8ed5123b",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-043-b.stderr",
+      "description": "Standard error for A/A calibration pair 43, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-043-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-043-a.stdout",
+      "description": "Standard output for A/A calibration pair 43, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-043-a-stdout.log",
+      "sha256": "264966dd860d6094bed304e1ed1d57d7da6fca9c209b5056515bd17b66240728",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-043-a.stderr",
+      "description": "Standard error for A/A calibration pair 43, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-043-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-044-a.stdout",
+      "description": "Standard output for A/A calibration pair 44, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-044-a-stdout.log",
+      "sha256": "9f5d1ce7bcdfd05dd6564e2bb241dff6ec1b3a7f54abc6254bb48177fb65db9d",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-044-a.stderr",
+      "description": "Standard error for A/A calibration pair 44, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-044-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-044-b.stdout",
+      "description": "Standard output for A/A calibration pair 44, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-044-b-stdout.log",
+      "sha256": "f0d2a524349fc6faa5a752194bf5f49ec408ff1556df5d2496bbc6ebc6320313",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-044-b.stderr",
+      "description": "Standard error for A/A calibration pair 44, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-044-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-045-a.stdout",
+      "description": "Standard output for A/A calibration pair 45, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-045-a-stdout.log",
+      "sha256": "3d748c242bec09954d8af59475cf909bfe56346ab6d40744e156b0cd21591a5e",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-045-a.stderr",
+      "description": "Standard error for A/A calibration pair 45, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-045-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-045-b.stdout",
+      "description": "Standard output for A/A calibration pair 45, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-045-b-stdout.log",
+      "sha256": "d91a6b14d4c122e53c96892b460e48cda985de1eca8f87fc89b69a2082901e9c",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-045-b.stderr",
+      "description": "Standard error for A/A calibration pair 45, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-045-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-046-b.stdout",
+      "description": "Standard output for A/A calibration pair 46, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-046-b-stdout.log",
+      "sha256": "deacec7d066db189c7f8da7e1d3e8fd93aa44e10cacabe19ba6e61f75f3e6fce",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-046-b.stderr",
+      "description": "Standard error for A/A calibration pair 46, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-046-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-046-a.stdout",
+      "description": "Standard output for A/A calibration pair 46, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-046-a-stdout.log",
+      "sha256": "e116de5c43fc551c02c2b846b6ca5950ba5bc5ab54f4db36f7b86e173f59db49",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-046-a.stderr",
+      "description": "Standard error for A/A calibration pair 46, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-046-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-047-b.stdout",
+      "description": "Standard output for A/A calibration pair 47, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-047-b-stdout.log",
+      "sha256": "8397537870fbd39e7c5818ac046008951400ed69e9367c256ec96477e2e72807",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-047-b.stderr",
+      "description": "Standard error for A/A calibration pair 47, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-047-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-047-a.stdout",
+      "description": "Standard output for A/A calibration pair 47, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-047-a-stdout.log",
+      "sha256": "365923066b670c750f9b80d884c77eb33e5439917ef9a397111cec514cea5f85",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-047-a.stderr",
+      "description": "Standard error for A/A calibration pair 47, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-047-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-048-a.stdout",
+      "description": "Standard output for A/A calibration pair 48, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-048-a-stdout.log",
+      "sha256": "e5a8dac076c9e154052901379ca3e579f3be0534b0ce9ef76a5794710142c4d6",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-048-a.stderr",
+      "description": "Standard error for A/A calibration pair 48, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-048-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-048-b.stdout",
+      "description": "Standard output for A/A calibration pair 48, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-048-b-stdout.log",
+      "sha256": "f947225ac11ec3d33f65a27a1432c142006e98ed328e510233b84847c3985eea",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-048-b.stderr",
+      "description": "Standard error for A/A calibration pair 48, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-048-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-049-a.stdout",
+      "description": "Standard output for A/A calibration pair 49, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-049-a-stdout.log",
+      "sha256": "ffb11f1fdefe7ffe27cc2b4ee8b2eea30f599df5d7f836087cb43b96b33905ff",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-049-a.stderr",
+      "description": "Standard error for A/A calibration pair 49, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-049-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-049-b.stdout",
+      "description": "Standard output for A/A calibration pair 49, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-049-b-stdout.log",
+      "sha256": "7d2f6c1f51f0e7359e89b7e68f46a6b6c9f2a5f67d43c7f595c2c21bf9af5fc9",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-049-b.stderr",
+      "description": "Standard error for A/A calibration pair 49, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-049-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-050-b.stdout",
+      "description": "Standard output for A/A calibration pair 50, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-050-b-stdout.log",
+      "sha256": "8424d4cb06149c187caa8c09eea5651848724d885a8ca557d678ab47287666b4",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-050-b.stderr",
+      "description": "Standard error for A/A calibration pair 50, copy b",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-050-b-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration-050-a.stdout",
+      "description": "Standard output for A/A calibration pair 50, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-050-a-stdout.log",
+      "sha256": "c2fc6fdd8a0cea03216d9664b8971c7d4a46405bcef2e49ce05670415554cd70",
+      "size_bytes": 163
+    },
+    {
+      "artifact_id": "calibration-050-a.stderr",
+      "description": "Standard error for A/A calibration pair 50, copy a",
+      "media_type": "text/plain",
+      "path": "artifacts/calibration-050-a-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "calibration.raw-timings",
+      "description": "Raw ordered A/A calibration timings and derived noise summary",
+      "media_type": "application/json",
+      "path": "artifacts/calibration-raw-timings.json",
+      "sha256": "6c3eeb7563b7a54a65f817bfe7b391cc9bd8d89953ba031586baa68abcaa2079",
+      "size_bytes": 15177
+    }
+  ],
+  "benchmark": {
+    "benchmark_name": "fmt_format_to_n_4k_string",
+    "command": [
+      "taskset",
+      "-c",
+      "3",
+      "./pp-audit/pp_bench"
+    ],
+    "lower_is_better": true,
+    "provenance": "owner_approved_generated",
+    "statistics": {
+      "alpha": 0.01,
+      "bootstrap_resamples": 10000,
+      "confidence_level": 0.99,
+      "design": "randomized_paired_blocks",
+      "maximum_pairs": 50,
+      "minimum_effect_fraction": 0.05,
+      "minimum_pairs": 15,
+      "multiple_testing_correction": "holm",
+      "random_seed": 20261001,
+      "test": "paired_permutation",
+      "warmup_iterations": 5
+    },
+    "unit": "nanoseconds"
+  },
+  "benchmark_run": {
+    "benchmark_name": "fmt_format_to_n_4k_string",
+    "command_id": "baseline-benchmark",
+    "observation_count": 1,
+    "raw_output_artifact_id": "baseline-benchmark.stdout",
+    "unit": "nanoseconds"
+  },
+  "calibration": {
+    "decision": "excessive_noise",
+    "median_pair_difference_fraction": -0.0020645560543942343,
+    "p95_absolute_pair_difference_fraction": 0.5044230844385112,
+    "pair_count": 50,
+    "rationale": "Observed A/A variation is too large relative to the minimum worthwhile effect.",
+    "raw_timing_artifact_id": "calibration.raw-timings"
+  },
+  "candidates": [],
+  "claims": [
+    {
+      "claim_id": "baseline-tests-passed",
+      "computation": "The recorded command returned exit status zero and did not time out.",
+      "source_artifact_ids": [
+        "baseline-test.stdout",
+        "baseline-test.stderr"
+      ],
+      "statement": "The configured baseline test command completed with exit status zero."
+    },
+    {
+      "claim_id": "baseline-benchmark-reproduced",
+      "computation": "Parse the captured JSON using the declared benchmark output contract.",
+      "source_artifact_ids": [
+        "baseline-benchmark.stdout"
+      ],
+      "statement": "The configured baseline benchmark completed successfully and emitted parseable output."
+    }
+  ],
+  "commands": [
+    {
+      "argv": [
+        "git",
+        "clone",
+        "--no-checkout",
+        "https://github.com/fmtlib/fmt",
+        "source"
+      ],
+      "command_id": "source-clone",
+      "duration_seconds": 3.713949328999888,
+      "exit_code": 0,
+      "purpose": "Clone repository without checking out a moving branch",
+      "started_at": "2026-11-26T15:41:51.915930Z",
+      "stderr_artifact_id": "source-clone.stderr",
+      "stdout_artifact_id": "source-clone.stdout",
+      "timed_out": false,
+      "working_directory": "."
+    },
+    {
+      "argv": [
+        "git",
+        "checkout",
+        "--detach",
+        "2520f410c82e7e7b630f39a6d9164e4bcbc029cd"
+      ],
+      "command_id": "source-checkout",
+      "duration_seconds": 0.0359262489998855,
+      "exit_code": 0,
+      "purpose": "Check out the exact requested commit in detached mode",
+      "started_at": "2026-11-26T15:41:55.630601Z",
+      "stderr_artifact_id": "source-checkout.stderr",
+      "stdout_artifact_id": "source-checkout.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "command_id": "source-identity",
+      "duration_seconds": 0.0025296349999734957,
+      "exit_code": 0,
+      "purpose": "Verify checked-out commit identity",
+      "started_at": "2026-11-26T15:41:55.667145Z",
+      "stderr_artifact_id": "source-identity.stderr",
+      "stdout_artifact_id": "source-identity.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "git",
+        "status",
+        "--porcelain",
+        "--untracked-files=all"
+      ],
+      "command_id": "source-cleanliness",
+      "duration_seconds": 0.016374193000046944,
+      "exit_code": 0,
+      "purpose": "Verify the pinned source starts without tracked or untracked changes",
+      "started_at": "2026-11-26T15:41:55.670092Z",
+      "stderr_artifact_id": "source-cleanliness.stderr",
+      "stdout_artifact_id": "source-cleanliness.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "cmake",
+        "-S",
+        ".",
+        "-B",
+        "build",
+        "-DCMAKE_BUILD_TYPE=Release"
+      ],
+      "command_id": "baseline-configure",
+      "duration_seconds": 1.115638898000043,
+      "exit_code": 0,
+      "purpose": "Configure the baseline build",
+      "started_at": "2026-11-26T15:41:55.686930Z",
+      "stderr_artifact_id": "baseline-configure.stderr",
+      "stdout_artifact_id": "baseline-configure.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "bash",
+        "-c",
+        "cmake --build build --parallel 4 && mkdir -p pp-audit && g++ -O3 -DNDEBUG -std=c++17 -DFMT_HEADER_ONLY -I include -I /workspaces/perfpilot/perfbench/audit/harness /workspaces/perfpilot/perfbench/audit/harness/pb-001-fmt-copy-str.cpp -pthread -o pp-audit/pp_bench"
+      ],
+      "command_id": "baseline-build",
+      "duration_seconds": 78.70934002000013,
+      "exit_code": 0,
+      "purpose": "Build the baseline from the clean configuration",
+      "started_at": "2026-11-26T15:41:56.803146Z",
+      "stderr_artifact_id": "baseline-build.stderr",
+      "stdout_artifact_id": "baseline-build.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "ctest",
+        "--test-dir",
+        "build",
+        "--output-on-failure"
+      ],
+      "command_id": "baseline-test",
+      "duration_seconds": 0.08231302500007587,
+      "exit_code": 0,
+      "purpose": "Run the configured baseline test suite",
+      "started_at": "2026-11-26T15:43:15.513076Z",
+      "stderr_artifact_id": "baseline-test.stderr",
+      "stdout_artifact_id": "baseline-test.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "baseline-benchmark",
+      "duration_seconds": 0.33020352199991976,
+      "exit_code": 0,
+      "purpose": "Reproduce the configured existing baseline benchmark",
+      "started_at": "2026-11-26T15:43:15.611426Z",
+      "stderr_artifact_id": "baseline-benchmark.stderr",
+      "stdout_artifact_id": "baseline-benchmark.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-warmup-001",
+      "duration_seconds": 0.33420956199984175,
+      "exit_code": 0,
+      "purpose": "Warm up the baseline before A/A calibration",
+      "started_at": "2026-11-26T15:43:15.943135Z",
+      "stderr_artifact_id": "calibration-warmup-001.stderr",
+      "stdout_artifact_id": "calibration-warmup-001.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-warmup-002",
+      "duration_seconds": 0.33257415399998536,
+      "exit_code": 0,
+      "purpose": "Warm up the baseline before A/A calibration",
+      "started_at": "2026-11-26T15:43:16.278074Z",
+      "stderr_artifact_id": "calibration-warmup-002.stderr",
+      "stdout_artifact_id": "calibration-warmup-002.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-warmup-003",
+      "duration_seconds": 0.33173046499996417,
+      "exit_code": 0,
+      "purpose": "Warm up the baseline before A/A calibration",
+      "started_at": "2026-11-26T15:43:16.611381Z",
+      "stderr_artifact_id": "calibration-warmup-003.stderr",
+      "stdout_artifact_id": "calibration-warmup-003.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-warmup-004",
+      "duration_seconds": 0.3348051730001771,
+      "exit_code": 0,
+      "purpose": "Warm up the baseline before A/A calibration",
+      "started_at": "2026-11-26T15:43:16.943693Z",
+      "stderr_artifact_id": "calibration-warmup-004.stderr",
+      "stdout_artifact_id": "calibration-warmup-004.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-warmup-005",
+      "duration_seconds": 0.3380224789998465,
+      "exit_code": 0,
+      "purpose": "Warm up the baseline before A/A calibration",
+      "started_at": "2026-11-26T15:43:17.279168Z",
+      "stderr_artifact_id": "calibration-warmup-005.stderr",
+      "stdout_artifact_id": "calibration-warmup-005.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-001-b",
+      "duration_seconds": 0.33198545999994167,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 1, copy b",
+      "started_at": "2026-11-26T15:43:17.617793Z",
+      "stderr_artifact_id": "calibration-001-b.stderr",
+      "stdout_artifact_id": "calibration-001-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-001-a",
+      "duration_seconds": 0.33205234800016115,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 1, copy a",
+      "started_at": "2026-11-26T15:43:17.950408Z",
+      "stderr_artifact_id": "calibration-001-a.stderr",
+      "stdout_artifact_id": "calibration-001-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-002-a",
+      "duration_seconds": 0.37316635700017287,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 2, copy a",
+      "started_at": "2026-11-26T15:43:18.283138Z",
+      "stderr_artifact_id": "calibration-002-a.stderr",
+      "stdout_artifact_id": "calibration-002-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-002-b",
+      "duration_seconds": 0.3347961160000068,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 2, copy b",
+      "started_at": "2026-11-26T15:43:18.657045Z",
+      "stderr_artifact_id": "calibration-002-b.stderr",
+      "stdout_artifact_id": "calibration-002-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-003-a",
+      "duration_seconds": 0.33163297099986266,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 3, copy a",
+      "started_at": "2026-11-26T15:43:18.992522Z",
+      "stderr_artifact_id": "calibration-003-a.stderr",
+      "stdout_artifact_id": "calibration-003-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-003-b",
+      "duration_seconds": 0.33510024199995314,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 3, copy b",
+      "started_at": "2026-11-26T15:43:19.324788Z",
+      "stderr_artifact_id": "calibration-003-b.stderr",
+      "stdout_artifact_id": "calibration-003-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-004-a",
+      "duration_seconds": 0.33198374500011596,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 4, copy a",
+      "started_at": "2026-11-26T15:43:19.660541Z",
+      "stderr_artifact_id": "calibration-004-a.stderr",
+      "stdout_artifact_id": "calibration-004-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-004-b",
+      "duration_seconds": 0.3351347719999467,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 4, copy b",
+      "started_at": "2026-11-26T15:43:19.993228Z",
+      "stderr_artifact_id": "calibration-004-b.stderr",
+      "stdout_artifact_id": "calibration-004-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-005-b",
+      "duration_seconds": 0.3403805799998736,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 5, copy b",
+      "started_at": "2026-11-26T15:43:20.329080Z",
+      "stderr_artifact_id": "calibration-005-b.stderr",
+      "stdout_artifact_id": "calibration-005-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-005-a",
+      "duration_seconds": 0.33585397699994246,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 5, copy a",
+      "started_at": "2026-11-26T15:43:20.670173Z",
+      "stderr_artifact_id": "calibration-005-a.stderr",
+      "stdout_artifact_id": "calibration-005-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-006-b",
+      "duration_seconds": 0.3349701859999641,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 6, copy b",
+      "started_at": "2026-11-26T15:43:21.006674Z",
+      "stderr_artifact_id": "calibration-006-b.stderr",
+      "stdout_artifact_id": "calibration-006-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-006-a",
+      "duration_seconds": 0.3363528980000865,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 6, copy a",
+      "started_at": "2026-11-26T15:43:21.342443Z",
+      "stderr_artifact_id": "calibration-006-a.stderr",
+      "stdout_artifact_id": "calibration-006-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-007-b",
+      "duration_seconds": 0.3326471789998777,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 7, copy b",
+      "started_at": "2026-11-26T15:43:21.679427Z",
+      "stderr_artifact_id": "calibration-007-b.stderr",
+      "stdout_artifact_id": "calibration-007-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-007-a",
+      "duration_seconds": 0.3325045560000035,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 7, copy a",
+      "started_at": "2026-11-26T15:43:22.012732Z",
+      "stderr_artifact_id": "calibration-007-a.stderr",
+      "stdout_artifact_id": "calibration-007-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-008-b",
+      "duration_seconds": 0.33554618499988464,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 8, copy b",
+      "started_at": "2026-11-26T15:43:22.345850Z",
+      "stderr_artifact_id": "calibration-008-b.stderr",
+      "stdout_artifact_id": "calibration-008-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-008-a",
+      "duration_seconds": 0.33895065399997293,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 8, copy a",
+      "started_at": "2026-11-26T15:43:22.682074Z",
+      "stderr_artifact_id": "calibration-008-a.stderr",
+      "stdout_artifact_id": "calibration-008-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-009-b",
+      "duration_seconds": 0.33135176400014643,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 9, copy b",
+      "started_at": "2026-11-26T15:43:23.021722Z",
+      "stderr_artifact_id": "calibration-009-b.stderr",
+      "stdout_artifact_id": "calibration-009-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-009-a",
+      "duration_seconds": 0.3340989149999132,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 9, copy a",
+      "started_at": "2026-11-26T15:43:23.353741Z",
+      "stderr_artifact_id": "calibration-009-a.stderr",
+      "stdout_artifact_id": "calibration-009-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-010-b",
+      "duration_seconds": 0.3338276599999972,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 10, copy b",
+      "started_at": "2026-11-26T15:43:23.688579Z",
+      "stderr_artifact_id": "calibration-010-b.stderr",
+      "stdout_artifact_id": "calibration-010-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-010-a",
+      "duration_seconds": 0.33076650699968013,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 10, copy a",
+      "started_at": "2026-11-26T15:43:24.023154Z",
+      "stderr_artifact_id": "calibration-010-a.stderr",
+      "stdout_artifact_id": "calibration-010-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-011-b",
+      "duration_seconds": 0.3323478709999108,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 11, copy b",
+      "started_at": "2026-11-26T15:43:24.354560Z",
+      "stderr_artifact_id": "calibration-011-b.stderr",
+      "stdout_artifact_id": "calibration-011-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-011-a",
+      "duration_seconds": 0.3325037889999294,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 11, copy a",
+      "started_at": "2026-11-26T15:43:24.687643Z",
+      "stderr_artifact_id": "calibration-011-a.stderr",
+      "stdout_artifact_id": "calibration-011-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-012-a",
+      "duration_seconds": 0.33176236999997855,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 12, copy a",
+      "started_at": "2026-11-26T15:43:25.020750Z",
+      "stderr_artifact_id": "calibration-012-a.stderr",
+      "stdout_artifact_id": "calibration-012-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-012-b",
+      "duration_seconds": 0.3415320899998733,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 12, copy b",
+      "started_at": "2026-11-26T15:43:25.353172Z",
+      "stderr_artifact_id": "calibration-012-b.stderr",
+      "stdout_artifact_id": "calibration-012-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-013-a",
+      "duration_seconds": 0.3307171129999915,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 13, copy a",
+      "started_at": "2026-11-26T15:43:25.695354Z",
+      "stderr_artifact_id": "calibration-013-a.stderr",
+      "stdout_artifact_id": "calibration-013-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-013-b",
+      "duration_seconds": 0.5043909720002375,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 13, copy b",
+      "started_at": "2026-11-26T15:43:26.026709Z",
+      "stderr_artifact_id": "calibration-013-b.stderr",
+      "stdout_artifact_id": "calibration-013-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-014-b",
+      "duration_seconds": 0.3383028230000491,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 14, copy b",
+      "started_at": "2026-11-26T15:43:26.531859Z",
+      "stderr_artifact_id": "calibration-014-b.stderr",
+      "stdout_artifact_id": "calibration-014-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-014-a",
+      "duration_seconds": 0.3315385329997298,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 14, copy a",
+      "started_at": "2026-11-26T15:43:26.870784Z",
+      "stderr_artifact_id": "calibration-014-a.stderr",
+      "stdout_artifact_id": "calibration-014-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-015-a",
+      "duration_seconds": 0.3359193370001776,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 15, copy a",
+      "started_at": "2026-11-26T15:43:27.203105Z",
+      "stderr_artifact_id": "calibration-015-a.stderr",
+      "stdout_artifact_id": "calibration-015-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-015-b",
+      "duration_seconds": 0.33645679100027337,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 15, copy b",
+      "started_at": "2026-11-26T15:43:27.539686Z",
+      "stderr_artifact_id": "calibration-015-b.stderr",
+      "stdout_artifact_id": "calibration-015-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-016-b",
+      "duration_seconds": 0.33011858600002597,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 16, copy b",
+      "started_at": "2026-11-26T15:43:27.876736Z",
+      "stderr_artifact_id": "calibration-016-b.stderr",
+      "stdout_artifact_id": "calibration-016-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-016-a",
+      "duration_seconds": 0.36374786500027767,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 16, copy a",
+      "started_at": "2026-11-26T15:43:28.207541Z",
+      "stderr_artifact_id": "calibration-016-a.stderr",
+      "stdout_artifact_id": "calibration-016-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-017-a",
+      "duration_seconds": 0.566449896999984,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 17, copy a",
+      "started_at": "2026-11-26T15:43:28.572168Z",
+      "stderr_artifact_id": "calibration-017-a.stderr",
+      "stdout_artifact_id": "calibration-017-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-017-b",
+      "duration_seconds": 0.33050856299996667,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 17, copy b",
+      "started_at": "2026-11-26T15:43:29.139306Z",
+      "stderr_artifact_id": "calibration-017-b.stderr",
+      "stdout_artifact_id": "calibration-017-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-018-a",
+      "duration_seconds": 0.33883855099975335,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 18, copy a",
+      "started_at": "2026-11-26T15:43:29.470568Z",
+      "stderr_artifact_id": "calibration-018-a.stderr",
+      "stdout_artifact_id": "calibration-018-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-018-b",
+      "duration_seconds": 0.3342402899997978,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 18, copy b",
+      "started_at": "2026-11-26T15:43:29.810173Z",
+      "stderr_artifact_id": "calibration-018-b.stderr",
+      "stdout_artifact_id": "calibration-018-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-019-a",
+      "duration_seconds": 0.33180720200016367,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 19, copy a",
+      "started_at": "2026-11-26T15:43:30.145143Z",
+      "stderr_artifact_id": "calibration-019-a.stderr",
+      "stdout_artifact_id": "calibration-019-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-019-b",
+      "duration_seconds": 0.35591533800015895,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 19, copy b",
+      "started_at": "2026-11-26T15:43:30.477592Z",
+      "stderr_artifact_id": "calibration-019-b.stderr",
+      "stdout_artifact_id": "calibration-019-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-020-b",
+      "duration_seconds": 0.36370658100031505,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 20, copy b",
+      "started_at": "2026-11-26T15:43:30.834239Z",
+      "stderr_artifact_id": "calibration-020-b.stderr",
+      "stdout_artifact_id": "calibration-020-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-020-a",
+      "duration_seconds": 0.3469046669997624,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 20, copy a",
+      "started_at": "2026-11-26T15:43:31.198683Z",
+      "stderr_artifact_id": "calibration-020-a.stderr",
+      "stdout_artifact_id": "calibration-020-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-021-a",
+      "duration_seconds": 0.4316451990002861,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 21, copy a",
+      "started_at": "2026-11-26T15:43:31.546423Z",
+      "stderr_artifact_id": "calibration-021-a.stderr",
+      "stdout_artifact_id": "calibration-021-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-021-b",
+      "duration_seconds": 0.33103582000012466,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 21, copy b",
+      "started_at": "2026-11-26T15:43:31.978762Z",
+      "stderr_artifact_id": "calibration-021-b.stderr",
+      "stdout_artifact_id": "calibration-021-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-022-b",
+      "duration_seconds": 0.33259420600006706,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 22, copy b",
+      "started_at": "2026-11-26T15:43:32.310564Z",
+      "stderr_artifact_id": "calibration-022-b.stderr",
+      "stdout_artifact_id": "calibration-022-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-022-a",
+      "duration_seconds": 0.3367479630001071,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 22, copy a",
+      "started_at": "2026-11-26T15:43:32.643872Z",
+      "stderr_artifact_id": "calibration-022-a.stderr",
+      "stdout_artifact_id": "calibration-022-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-023-b",
+      "duration_seconds": 0.3318498980002005,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 23, copy b",
+      "started_at": "2026-11-26T15:43:32.981307Z",
+      "stderr_artifact_id": "calibration-023-b.stderr",
+      "stdout_artifact_id": "calibration-023-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-023-a",
+      "duration_seconds": 0.33054226600006587,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 23, copy a",
+      "started_at": "2026-11-26T15:43:33.313758Z",
+      "stderr_artifact_id": "calibration-023-a.stderr",
+      "stdout_artifact_id": "calibration-023-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-024-b",
+      "duration_seconds": 0.3388406220001343,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 24, copy b",
+      "started_at": "2026-11-26T15:43:33.644923Z",
+      "stderr_artifact_id": "calibration-024-b.stderr",
+      "stdout_artifact_id": "calibration-024-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-024-a",
+      "duration_seconds": 0.5600319039999704,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 24, copy a",
+      "started_at": "2026-11-26T15:43:33.984391Z",
+      "stderr_artifact_id": "calibration-024-a.stderr",
+      "stdout_artifact_id": "calibration-024-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-025-a",
+      "duration_seconds": 0.34238243700019666,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 25, copy a",
+      "started_at": "2026-11-26T15:43:34.545144Z",
+      "stderr_artifact_id": "calibration-025-a.stderr",
+      "stdout_artifact_id": "calibration-025-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-025-b",
+      "duration_seconds": 0.3333016139999927,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 25, copy b",
+      "started_at": "2026-11-26T15:43:34.888351Z",
+      "stderr_artifact_id": "calibration-025-b.stderr",
+      "stdout_artifact_id": "calibration-025-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-026-a",
+      "duration_seconds": 0.3359537440001077,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 26, copy a",
+      "started_at": "2026-11-26T15:43:35.222448Z",
+      "stderr_artifact_id": "calibration-026-a.stderr",
+      "stdout_artifact_id": "calibration-026-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-026-b",
+      "duration_seconds": 0.33572079300029145,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 26, copy b",
+      "started_at": "2026-11-26T15:43:35.559063Z",
+      "stderr_artifact_id": "calibration-026-b.stderr",
+      "stdout_artifact_id": "calibration-026-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-027-a",
+      "duration_seconds": 0.33169523100013976,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 27, copy a",
+      "started_at": "2026-11-26T15:43:35.895568Z",
+      "stderr_artifact_id": "calibration-027-a.stderr",
+      "stdout_artifact_id": "calibration-027-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-027-b",
+      "duration_seconds": 0.3414035209998474,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 27, copy b",
+      "started_at": "2026-11-26T15:43:36.228010Z",
+      "stderr_artifact_id": "calibration-027-b.stderr",
+      "stdout_artifact_id": "calibration-027-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-028-b",
+      "duration_seconds": 0.5969271069998285,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 28, copy b",
+      "started_at": "2026-11-26T15:43:36.570245Z",
+      "stderr_artifact_id": "calibration-028-b.stderr",
+      "stdout_artifact_id": "calibration-028-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-028-a",
+      "duration_seconds": 0.33056166200003645,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 28, copy a",
+      "started_at": "2026-11-26T15:43:37.167853Z",
+      "stderr_artifact_id": "calibration-028-a.stderr",
+      "stdout_artifact_id": "calibration-028-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-029-a",
+      "duration_seconds": 0.335395662999872,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 29, copy a",
+      "started_at": "2026-11-26T15:43:37.499148Z",
+      "stderr_artifact_id": "calibration-029-a.stderr",
+      "stdout_artifact_id": "calibration-029-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-029-b",
+      "duration_seconds": 0.3333292209999854,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 29, copy b",
+      "started_at": "2026-11-26T15:43:37.835161Z",
+      "stderr_artifact_id": "calibration-029-b.stderr",
+      "stdout_artifact_id": "calibration-029-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-030-a",
+      "duration_seconds": 0.33101670899986857,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 30, copy a",
+      "started_at": "2026-11-26T15:43:38.169205Z",
+      "stderr_artifact_id": "calibration-030-a.stderr",
+      "stdout_artifact_id": "calibration-030-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-030-b",
+      "duration_seconds": 0.38220368699967366,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 30, copy b",
+      "started_at": "2026-11-26T15:43:38.500836Z",
+      "stderr_artifact_id": "calibration-030-b.stderr",
+      "stdout_artifact_id": "calibration-030-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-031-b",
+      "duration_seconds": 0.5277630499999759,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 31, copy b",
+      "started_at": "2026-11-26T15:43:38.883666Z",
+      "stderr_artifact_id": "calibration-031-b.stderr",
+      "stdout_artifact_id": "calibration-031-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-031-a",
+      "duration_seconds": 0.33122845499974574,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 31, copy a",
+      "started_at": "2026-11-26T15:43:39.412173Z",
+      "stderr_artifact_id": "calibration-031-a.stderr",
+      "stdout_artifact_id": "calibration-031-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-032-a",
+      "duration_seconds": 0.5416215000000193,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 32, copy a",
+      "started_at": "2026-11-26T15:43:39.744098Z",
+      "stderr_artifact_id": "calibration-032-a.stderr",
+      "stdout_artifact_id": "calibration-032-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-032-b",
+      "duration_seconds": 0.35669052100001863,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 32, copy b",
+      "started_at": "2026-11-26T15:43:40.286371Z",
+      "stderr_artifact_id": "calibration-032-b.stderr",
+      "stdout_artifact_id": "calibration-032-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-033-a",
+      "duration_seconds": 0.333462038000107,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 33, copy a",
+      "started_at": "2026-11-26T15:43:40.643733Z",
+      "stderr_artifact_id": "calibration-033-a.stderr",
+      "stdout_artifact_id": "calibration-033-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-033-b",
+      "duration_seconds": 0.33001132100025643,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 33, copy b",
+      "started_at": "2026-11-26T15:43:40.977860Z",
+      "stderr_artifact_id": "calibration-033-b.stderr",
+      "stdout_artifact_id": "calibration-033-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-034-a",
+      "duration_seconds": 0.3301351159998376,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 34, copy a",
+      "started_at": "2026-11-26T15:43:41.308680Z",
+      "stderr_artifact_id": "calibration-034-a.stderr",
+      "stdout_artifact_id": "calibration-034-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-034-b",
+      "duration_seconds": 0.5256929879997188,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 34, copy b",
+      "started_at": "2026-11-26T15:43:41.639612Z",
+      "stderr_artifact_id": "calibration-034-b.stderr",
+      "stdout_artifact_id": "calibration-034-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-035-b",
+      "duration_seconds": 0.3490741299997353,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 35, copy b",
+      "started_at": "2026-11-26T15:43:42.166029Z",
+      "stderr_artifact_id": "calibration-035-b.stderr",
+      "stdout_artifact_id": "calibration-035-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-035-a",
+      "duration_seconds": 0.33229284900016864,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 35, copy a",
+      "started_at": "2026-11-26T15:43:42.515812Z",
+      "stderr_artifact_id": "calibration-035-a.stderr",
+      "stdout_artifact_id": "calibration-035-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-036-b",
+      "duration_seconds": 0.33204798299993854,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 36, copy b",
+      "started_at": "2026-11-26T15:43:42.848789Z",
+      "stderr_artifact_id": "calibration-036-b.stderr",
+      "stdout_artifact_id": "calibration-036-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-036-a",
+      "duration_seconds": 0.3318256879997534,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 36, copy a",
+      "started_at": "2026-11-26T15:43:43.181526Z",
+      "stderr_artifact_id": "calibration-036-a.stderr",
+      "stdout_artifact_id": "calibration-036-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-037-a",
+      "duration_seconds": 0.3330863159999353,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 37, copy a",
+      "started_at": "2026-11-26T15:43:43.514071Z",
+      "stderr_artifact_id": "calibration-037-a.stderr",
+      "stdout_artifact_id": "calibration-037-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-037-b",
+      "duration_seconds": 0.36382568099998025,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 37, copy b",
+      "started_at": "2026-11-26T15:43:43.847755Z",
+      "stderr_artifact_id": "calibration-037-b.stderr",
+      "stdout_artifact_id": "calibration-037-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-038-a",
+      "duration_seconds": 0.3315360219999093,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 38, copy a",
+      "started_at": "2026-11-26T15:43:44.212317Z",
+      "stderr_artifact_id": "calibration-038-a.stderr",
+      "stdout_artifact_id": "calibration-038-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-038-b",
+      "duration_seconds": 0.5455119410003135,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 38, copy b",
+      "started_at": "2026-11-26T15:43:44.544521Z",
+      "stderr_artifact_id": "calibration-038-b.stderr",
+      "stdout_artifact_id": "calibration-038-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-039-b",
+      "duration_seconds": 0.33073683899965545,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 39, copy b",
+      "started_at": "2026-11-26T15:43:45.090734Z",
+      "stderr_artifact_id": "calibration-039-b.stderr",
+      "stdout_artifact_id": "calibration-039-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-039-a",
+      "duration_seconds": 0.33440531799988094,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 39, copy a",
+      "started_at": "2026-11-26T15:43:45.422228Z",
+      "stderr_artifact_id": "calibration-039-a.stderr",
+      "stdout_artifact_id": "calibration-039-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-040-a",
+      "duration_seconds": 0.34212583099997573,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 40, copy a",
+      "started_at": "2026-11-26T15:43:45.757350Z",
+      "stderr_artifact_id": "calibration-040-a.stderr",
+      "stdout_artifact_id": "calibration-040-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-040-b",
+      "duration_seconds": 0.33067762400014544,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 40, copy b",
+      "started_at": "2026-11-26T15:43:46.100137Z",
+      "stderr_artifact_id": "calibration-040-b.stderr",
+      "stdout_artifact_id": "calibration-040-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-041-b",
+      "duration_seconds": 0.3332368830001542,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 41, copy b",
+      "started_at": "2026-11-26T15:43:46.431478Z",
+      "stderr_artifact_id": "calibration-041-b.stderr",
+      "stdout_artifact_id": "calibration-041-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-041-a",
+      "duration_seconds": 0.3379969220000021,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 41, copy a",
+      "started_at": "2026-11-26T15:43:46.765421Z",
+      "stderr_artifact_id": "calibration-041-a.stderr",
+      "stdout_artifact_id": "calibration-041-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-042-a",
+      "duration_seconds": 0.3312299780000103,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 42, copy a",
+      "started_at": "2026-11-26T15:43:47.104116Z",
+      "stderr_artifact_id": "calibration-042-a.stderr",
+      "stdout_artifact_id": "calibration-042-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-042-b",
+      "duration_seconds": 0.3341102139997929,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 42, copy b",
+      "started_at": "2026-11-26T15:43:47.436127Z",
+      "stderr_artifact_id": "calibration-042-b.stderr",
+      "stdout_artifact_id": "calibration-042-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-043-b",
+      "duration_seconds": 0.33533290600007604,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 43, copy b",
+      "started_at": "2026-11-26T15:43:47.770930Z",
+      "stderr_artifact_id": "calibration-043-b.stderr",
+      "stdout_artifact_id": "calibration-043-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-043-a",
+      "duration_seconds": 0.3312707119998777,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 43, copy a",
+      "started_at": "2026-11-26T15:43:48.106893Z",
+      "stderr_artifact_id": "calibration-043-a.stderr",
+      "stdout_artifact_id": "calibration-043-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-044-a",
+      "duration_seconds": 0.3340670110001156,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 44, copy a",
+      "started_at": "2026-11-26T15:43:48.438880Z",
+      "stderr_artifact_id": "calibration-044-a.stderr",
+      "stdout_artifact_id": "calibration-044-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-044-b",
+      "duration_seconds": 0.3824710620001497,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 44, copy b",
+      "started_at": "2026-11-26T15:43:48.773711Z",
+      "stderr_artifact_id": "calibration-044-b.stderr",
+      "stdout_artifact_id": "calibration-044-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-045-a",
+      "duration_seconds": 0.3334895600000891,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 45, copy a",
+      "started_at": "2026-11-26T15:43:49.156831Z",
+      "stderr_artifact_id": "calibration-045-a.stderr",
+      "stdout_artifact_id": "calibration-045-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-045-b",
+      "duration_seconds": 0.3327090849998058,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 45, copy b",
+      "started_at": "2026-11-26T15:43:49.491059Z",
+      "stderr_artifact_id": "calibration-045-b.stderr",
+      "stdout_artifact_id": "calibration-045-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-046-b",
+      "duration_seconds": 0.34176318199979505,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 46, copy b",
+      "started_at": "2026-11-26T15:43:49.824547Z",
+      "stderr_artifact_id": "calibration-046-b.stderr",
+      "stdout_artifact_id": "calibration-046-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-046-a",
+      "duration_seconds": 0.332981122000092,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 46, copy a",
+      "started_at": "2026-11-26T15:43:50.166922Z",
+      "stderr_artifact_id": "calibration-046-a.stderr",
+      "stdout_artifact_id": "calibration-046-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-047-b",
+      "duration_seconds": 0.3317590440001368,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 47, copy b",
+      "started_at": "2026-11-26T15:43:50.500564Z",
+      "stderr_artifact_id": "calibration-047-b.stderr",
+      "stdout_artifact_id": "calibration-047-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-047-a",
+      "duration_seconds": 0.33978858199998285,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 47, copy a",
+      "started_at": "2026-11-26T15:43:50.832952Z",
+      "stderr_artifact_id": "calibration-047-a.stderr",
+      "stdout_artifact_id": "calibration-047-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-048-a",
+      "duration_seconds": 0.3350863059999938,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 48, copy a",
+      "started_at": "2026-11-26T15:43:51.173426Z",
+      "stderr_artifact_id": "calibration-048-a.stderr",
+      "stdout_artifact_id": "calibration-048-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-048-b",
+      "duration_seconds": 0.3303555170000436,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 48, copy b",
+      "started_at": "2026-11-26T15:43:51.509200Z",
+      "stderr_artifact_id": "calibration-048-b.stderr",
+      "stdout_artifact_id": "calibration-048-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-049-a",
+      "duration_seconds": 0.3372947419998127,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 49, copy a",
+      "started_at": "2026-11-26T15:43:51.840453Z",
+      "stderr_artifact_id": "calibration-049-a.stderr",
+      "stdout_artifact_id": "calibration-049-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-049-b",
+      "duration_seconds": 0.33476572799963833,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 49, copy b",
+      "started_at": "2026-11-26T15:43:52.178405Z",
+      "stderr_artifact_id": "calibration-049-b.stderr",
+      "stdout_artifact_id": "calibration-049-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-050-b",
+      "duration_seconds": 0.337220829999751,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 50, copy b",
+      "started_at": "2026-11-26T15:43:52.513866Z",
+      "stderr_artifact_id": "calibration-050-b.stderr",
+      "stdout_artifact_id": "calibration-050-b.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "taskset",
+        "-c",
+        "3",
+        "./pp-audit/pp_bench"
+      ],
+      "command_id": "calibration-050-a",
+      "duration_seconds": 0.33812061199978416,
+      "exit_code": 0,
+      "purpose": "A/A calibration pair 50, copy a",
+      "started_at": "2026-11-26T15:43:52.851717Z",
+      "stderr_artifact_id": "calibration-050-a.stderr",
+      "stdout_artifact_id": "calibration-050-a.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    }
+  ],
+  "created_at": "2026-11-26T15:43:15.595863Z",
+  "environment": {
+    "machine": {
+      "architecture": "x86_64",
+      "cpu_affinity": [],
+      "cpu_governor": null,
+      "cpu_model": "x86_64",
+      "kernel": "6.8.0-1070-azure",
+      "logical_cpu_count": 4,
+      "memory_bytes": 16770469888,
+      "os": "Linux"
+    },
+    "toolchain": {
+      "build_type": "Release",
+      "cmake_version": "cmake version 3.28.3",
+      "compile_flags": [],
+      "compiler_id": "c++",
+      "compiler_path": "/usr/bin/c++",
+      "compiler_version": "c++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+      "linker_flags": []
+    }
+  },
+  "limitations": [
+    "Only the explicitly configured build and test commands were executed.",
+    "Passing tests establish only the behavior exercised by those tests.",
+    "Local development execution is not sandboxed: repository code can access the host filesystem and network, and configured resource limits are not enforced.",
+    "AUDIT MODE: the candidate is the merged human fix from the PerfBench answer key, built at its own commit. This is not a blinded agent evaluation."
+  ],
+  "profile": null,
+  "repository": {
+    "commit": "2520f410c82e7e7b630f39a6d9164e4bcbc029cd",
+    "dirty": false,
+    "url": "https://github.com/fmtlib/fmt"
+  },
+  "run_id": "20261126T154151Z-86a1f7a3",
+  "sandbox": {
+    "environment_sanitized": true,
+    "host_filesystem_accessible": true,
+    "isolation": "none",
+    "kind": "local",
+    "network_accessible": true,
+    "resource_limits_enforced": false,
+    "warning": "Local development execution is not sandboxed: repository code can access the host filesystem and network, and configured resource limits are not enforced."
+  },
+  "schema_version": "1.0.0",
+  "status": "calibration_inconclusive"
+}

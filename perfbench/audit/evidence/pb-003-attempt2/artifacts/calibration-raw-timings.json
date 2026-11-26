@@ -1,0 +1,714 @@
+{
+  "acceptance_rule": "p95_absolute_pair_difference_fraction < minimum_effect_fraction",
+  "benchmark": "simdjson_numbers_type_scan",
+  "kind": "a_a_calibration",
+  "median_pair_difference_fraction": -0.000985545370882439,
+  "minimum_effect_fraction": 0.05,
+  "p95_absolute_pair_difference_fraction": 0.021050877063169746,
+  "pair_count": 50,
+  "pairs": [
+    {
+      "a": 123470.458,
+      "b": 124266.061,
+      "order": [
+        "b",
+        "a"
+      ],
+      "output_artifacts": {
+        "a": "calibration-001-a.stdout",
+        "b": "calibration-001-b.stdout"
+      },
+      "pair": 1,
+      "relative_difference": -0.0064229771469421736
+    },
+    {
+      "a": 124580.898,
+      "b": 124021.415,
+      "order": [
+        "a",
+        "b"
+      ],
+      "output_artifacts": {
+        "a": "calibration-002-a.stdout",
+        "b": "calibration-002-b.stdout"
+      },
+      "pair": 2,
+      "relative_difference": 0.004501028113925935
+    },
+    {
+      "a": 123465.299,
+      "b": 122659.626,
+      "order": [
+        "a",
+        "b"
+      ],
+      "output_artifacts": {
+        "a": "calibration-003-a.stdout",
+        "b": "calibration-003-b.stdout"
+      },
+      "pair": 3,
+      "relative_difference": 0.006546862330176395
+    },
+    {
+      "a": 124975.754,
+      "b": 123349.763,
+      "order": [
+        "a",
+        "b"
+      ],
+      "output_artifacts": {
+        "a": "calibration-004-a.stdout",
+        "b": "calibration-004-b.stdout"
+      },
+      "pair": 4,
+      "relative_difference": 0.01309564171772162
+    },
+    {
+      "a": 125009.607,
+      "b": 124987.486,
+      "order": [
+        "b",
+        "a"
+      ],
+      "output_artifacts": {
+        "a": "calibration-005-a.stdout",
+        "b": "calibration-005-b.stdout"
+      },
+      "pair": 5,
+      "relative_difference": 0.00017697005780782567
+    },
+    {
+      "a": 122264.931,
+      "b": 126022.425,
+      "order": [
+        "b",
+        "a"
+      ],
+      "output_artifacts": {
+        "a": "calibration-006-a.stdout",
+        "b": "calibration-006-b.stdout"
+      },
+      "pair": 6,
+      "relative_difference": -0.030267300441992752
+    },
+    {
+      "a": 122719.96,
+      "b": 124289.485,
+      "order": [
+        "b",
+        "a"
+      ],
+      "output_artifacts": {
+        "a": "calibration-007-a.stdout",
+        "b": "calibration-007-b.stdout"
+      },
+      "pair": 7,
+      "relative_difference": -0.012708218505571673
+    },
+    {
+      "a": 124753.229,
+      "b": 124380.465,
+      "order": [
+        "b",
+        "a"
+      ],
+      "output_artifacts": {
+        "a": "calibration-008-a.stdout",
+        "b": "calibration-008-b.stdout"
+      },
+      "pair": 8,
+      "relative_difference": 0.002992481619126236
+    },
+    {
+      "a": 123393.164,
+      "b": 123869.102,
+      "order": [
+        "b",
+        "a"
+      ],
+      "output_artifacts": {
+        "a": "calibration-009-a.stdout",
+        "b": "calibration-009-b.stdout"
+      },
+      "pair": 9,
+      "relative_difference": -0.0038496613955644543
+    },
+    {
+      "a": 127997.978,
+      "b": 124096.765,
+      "order": [
+        "b",
+        "a"
+      ],
+      "output_artifacts": {
+        "a": "calibration-010-a.stdout",
+        "b": "calibration-010-b.stdout"
+      },
+      "pair": 10,
+      "relative_difference": 0.03095037170211838
+    },
+    {
+      "a": 124112.595,
+      "b": 124670.265,
+      "order": [
+        "b",
+        "a"
+      ],
+      "output_artifacts": {
+        "a": "calibration-011-a.stdout",
+        "b": "calibration-011-b.stdout"
+      },
+      "pair": 11,
+      "relative_difference": -0.004483186663261273
+    },
+    {
+      "a": 122742.923,
+      "b": 124059.186,
+      "order": [
+        "a",
+        "b"
+      ],
+      "output_artifacts": {
+        "a": "calibration-012-a.stdout",
+        "b": "calibration-012-b.stdout"
+      },
+      "pair": 12,
+      "relative_difference": -0.010666545803301918
+    },
+    {
+      "a": 125710.604,
+      "b": 123051.999,
+      "order": [
+        "a",
+        "b"
+      ],
+      "output_artifacts": {
+        "a": "calibration-013-a.stdout",
+        "b": "calibration-013-b.stdout"
+      },
+      "pair": 13,
+      "relative_difference": 0.02137463564006854
+    },
+    {
+      "a": 123454.999,
+      "b": 123335.617,
+      "order": [
+        "b",
+        "a"
+      ],
+      "output_artifacts": {
+        "a": "calibration-014-a.stdout",
+        "b": "calibration-014-b.stdout"
+      },
+      "pair": 14,
+      "relative_difference": 0.0009674760080828827
+    },
+    {
+      "a": 126419.085,
+      "b": 124664.584,
+      "order": [
+        "a",
+        "b"
+      ],
+      "output_artifacts": {
+        "a": "calibration-015-a.stdout",
+        "b": "calibration-015-b.stdout"
+      },
+      "pair": 15,
+      "relative_difference": 0.013975429043137042
+    },
+    {
+      "a": 122898.031,
+      "b": 124346.762,
+      "order": [
+        "b",
+        "a"
+      ],
+      "output_artifacts": {
+        "a": "calibration-016-a.stdout",
+        "b": "calibration-016-b.stdout"
+      },
+      "pair": 16,
+      "relative_difference": -0.01171900109540426
+    },
+    {
+      "a": 124481.964,
+      "b": 123444.74,
+      "order": [
+        "a",
+        "b"
+      ],
+      "output_artifacts": {
+        "a": "calibration-017-a.stdout",
+        "b": "calibration-017-b.stdout"
+      },
+      "pair": 17,
+      "relative_difference": 0.008367182584736833
+    },
+    {
+      "a": 124432.652,
+      "b": 123788.21,
+      "order": [
+        "a",
+        "b"
+      ],
+      "output_artifacts": {
+        "a": "calibration-018-a.stdout",
+        "b": "calibration-018-b.stdout"
+      },
+      "pair": 18,
+      "relative_difference": 0.005192488615239725
+    },
+    {
+      "a": 122594.986,
+      "b": 123306.833,
+      "order": [
+        "a",
+        "b"
+      ],
+      "output_artifacts": {
+        "a": "calibration-019-a.stdout",
+        "b": "calibration-019-b.stdout"
+      },
+      "pair": 19,
+      "relative_difference": -0.005789684703389642
+    },
+    {
+      "a": 123635.175,
+      "b": 124125.529,
+      "order": [
+        "b",
+        "a"
+      ],
+      "output_artifacts": {
+        "a": "calibration-020-a.stdout",
+        "b": "calibration-020-b.stdout"
+      },
+      "pair": 20,
+      "relative_difference": -0.0039582871059326025
+    },
+    {
+      "a": 122729.387,
+      "b": 124188.857,
+      "order": [
+        "a",
+        "b"
+      ],
+      "output_artifacts": {
+        "a": "calibration-021-a.stdout",
+        "b": "calibration-021-b.stdout"
+      },
+      "pair": 21,
+      "relative_difference": -0.011821483713451333
+    },
+    {
+      "a": 124912.947,
+      "b": 125878.186,
+      "order": [
+        "b",
+        "a"
+      ],
+      "output_artifacts": {
+        "a": "calibration-022-a.stdout",
+        "b": "calibration-022-b.stdout"
+      },
+      "pair": 22,
+      "relative_difference": -0.0076975528476917994
+    },
+    {
+      "a": 123649.592,
+      "b": 123851.528,
+      "order": [
+        "b",
+        "a"
+      ],
+      "output_artifacts": {
+        "a": "calibration-023-a.stdout",
+        "b": "calibration-023-b.stdout"
+      },
+      "pair": 23,
+      "relative_difference": -0.0016317986763049923
+    },
+    {
+      "a": 124272.163,
+      "b": 124237.177,
+      "order": [
+        "b",
+        "a"
+      ],
+      "output_artifacts": {
+        "a": "calibration-024-a.stdout",
+        "b": "calibration-024-b.stdout"
+      },
+      "pair": 24,
+      "relative_difference": 0.0002815668819530439
+    },
+    {
+      "a": 125029.945,
+      "b": 123010.761,
+      "order": [
+        "a",
+        "b"
+      ],
+      "output_artifacts": {
+        "a": "calibration-025-a.stdout",
+        "b": "calibration-025-b.stdout"
+      },
+      "pair": 25,
+      "relative_difference": 0.016281069607986105
+    },
+    {
+      "a": 123850.888,
+      "b": 122246.878,
+      "order": [
+        "a",
+        "b"
+      ],
+      "output_artifacts": {
+        "a": "calibration-026-a.stdout",
+        "b": "calibration-026-b.stdout"
+      },
+      "pair": 26,
+      "relative_difference": 0.013035551082572682
+    },
+    {
+      "a": 124230.495,
+      "b": 125000.35,
+      "order": [
+        "a",
+        "b"
+      ],
+      "output_artifacts": {
+        "a": "calibration-027-a.stdout",
+        "b": "calibration-027-b.stdout"
+      },
+      "pair": 27,
+      "relative_difference": -0.00617784688729046
+    },
+    {
+      "a": 124240.063,
+      "b": 123918.553,
+      "order": [
+        "b",
+        "a"
+      ],
+      "output_artifacts": {
+        "a": "calibration-028-a.stdout",
+        "b": "calibration-028-b.stdout"
+      },
+      "pair": 28,
+      "relative_difference": 0.002591165321457102
+    },
+    {
+      "a": 124659.926,
+      "b": 124256.313,
+      "order": [
+        "a",
+        "b"
+      ],
+      "output_artifacts": {
+        "a": "calibration-029-a.stdout",
+        "b": "calibration-029-b.stdout"
+      },
+      "pair": 29,
+      "relative_difference": 0.0032429623846278034
+    },
+    {
+      "a": 123082.796,
+      "b": 123357.287,
+      "order": [
+        "a",
+        "b"
+      ],
+      "output_artifacts": {
+        "a": "calibration-030-a.stdout",
+        "b": "calibration-030-b.stdout"
+      },
+      "pair": 30,
+      "relative_difference": -0.002227648981923079
+    },
+    {
+      "a": 123483.603,
+      "b": 123169.167,
+      "order": [
+        "b",
+        "a"
+      ],
+      "output_artifacts": {
+        "a": "calibration-031-a.stdout",
+        "b": "calibration-031-b.stdout"
+      },
+      "pair": 31,
+      "relative_difference": 0.002549624721425196
+    },
+    {
+      "a": 122557.777,
+      "b": 124496.581,
+      "order": [
+        "a",
+        "b"
+      ],
+      "output_artifacts": {
+        "a": "calibration-032-a.stdout",
+        "b": "calibration-032-b.stdout"
+      },
+      "pair": 32,
+      "relative_difference": -0.015695363689961734
+    },
+    {
+      "a": 124843.557,
+      "b": 122291.251,
+      "order": [
+        "a",
+        "b"
+      ],
+      "output_artifacts": {
+        "a": "calibration-033-a.stdout",
+        "b": "calibration-033-b.stdout"
+      },
+      "pair": 33,
+      "relative_difference": 0.020655172135849
+    },
+    {
+      "a": 122003.715,
+      "b": 123051.006,
+      "order": [
+        "a",
+        "b"
+      ],
+      "output_artifacts": {
+        "a": "calibration-034-a.stdout",
+        "b": "calibration-034-b.stdout"
+      },
+      "pair": 34,
+      "relative_difference": -0.008547405214037868
+    },
+    {
+      "a": 123406.499,
+      "b": 122968.653,
+      "order": [
+        "b",
+        "a"
+      ],
+      "output_artifacts": {
+        "a": "calibration-035-a.stdout",
+        "b": "calibration-035-b.stdout"
+      },
+      "pair": 35,
+      "relative_difference": 0.0035543032359041664
+    },
+    {
+      "a": 123989.967,
+      "b": 123843.664,
+      "order": [
+        "b",
+        "a"
+      ],
+      "output_artifacts": {
+        "a": "calibration-036-a.stdout",
+        "b": "calibration-036-b.stdout"
+      },
+      "pair": 36,
+      "relative_difference": 0.0011806549370210364
+    },
+    {
+      "a": 123347.709,
+      "b": 123389.567,
+      "order": [
+        "a",
+        "b"
+      ],
+      "output_artifacts": {
+        "a": "calibration-037-a.stdout",
+        "b": "calibration-037-b.stdout"
+      },
+      "pair": 37,
+      "relative_difference": -0.00033929206545988533
+    },
+    {
+      "a": 123777.751,
+      "b": 123994.926,
+      "order": [
+        "a",
+        "b"
+      ],
+      "output_artifacts": {
+        "a": "calibration-038-a.stdout",
+        "b": "calibration-038-b.stdout"
+      },
+      "pair": 38,
+      "relative_difference": -0.0017530181505848838
+    },
+    {
+      "a": 123425.805,
+      "b": 125327.179,
+      "order": [
+        "b",
+        "a"
+      ],
+      "output_artifacts": {
+        "a": "calibration-039-a.stdout",
+        "b": "calibration-039-b.stdout"
+      },
+      "pair": 39,
+      "relative_difference": -0.01528724576023587
+    },
+    {
+      "a": 124187.105,
+      "b": 124582.13,
+      "order": [
+        "a",
+        "b"
+      ],
+      "output_artifacts": {
+        "a": "calibration-040-a.stdout",
+        "b": "calibration-040-b.stdout"
+      },
+      "pair": 40,
+      "relative_difference": -0.003175834825395582
+    },
+    {
+      "a": 123243.626,
+      "b": 122715.961,
+      "order": [
+        "b",
+        "a"
+      ],
+      "output_artifacts": {
+        "a": "calibration-041-a.stdout",
+        "b": "calibration-041-b.stdout"
+      },
+      "pair": 41,
+      "relative_difference": 0.00429066422200496
+    },
+    {
+      "a": 124679.361,
+      "b": 125320.607,
+      "order": [
+        "a",
+        "b"
+      ],
+      "output_artifacts": {
+        "a": "calibration-042-a.stdout",
+        "b": "calibration-042-b.stdout"
+      },
+      "pair": 42,
+      "relative_difference": -0.005129968656635982
+    },
+    {
+      "a": 123215.393,
+      "b": 124088.58,
+      "order": [
+        "b",
+        "a"
+      ],
+      "output_artifacts": {
+        "a": "calibration-043-a.stdout",
+        "b": "calibration-043-b.stdout"
+      },
+      "pair": 43,
+      "relative_difference": -0.007061649591856782
+    },
+    {
+      "a": 123738.488,
+      "b": 123134.412,
+      "order": [
+        "a",
+        "b"
+      ],
+      "output_artifacts": {
+        "a": "calibration-044-a.stdout",
+        "b": "calibration-044-b.stdout"
+      },
+      "pair": 44,
+      "relative_difference": 0.0048938218816241144
+    },
+    {
+      "a": 123126.858,
+      "b": 125221.332,
+      "order": [
+        "a",
+        "b"
+      ],
+      "output_artifacts": {
+        "a": "calibration-045-a.stdout",
+        "b": "calibration-045-b.stdout"
+      },
+      "pair": 45,
+      "relative_difference": -0.016867237888868864
+    },
+    {
+      "a": 122435.98,
+      "b": 123436.034,
+      "order": [
+        "b",
+        "a"
+      ],
+      "output_artifacts": {
+        "a": "calibration-046-a.stdout",
+        "b": "calibration-046-b.stdout"
+      },
+      "pair": 46,
+      "relative_difference": -0.008134752579038977
+    },
+    {
+      "a": 123306.041,
+      "b": 123199.433,
+      "order": [
+        "b",
+        "a"
+      ],
+      "output_artifacts": {
+        "a": "calibration-047-a.stdout",
+        "b": "calibration-047-b.stdout"
+      },
+      "pair": 47,
+      "relative_difference": 0.0008649544228781946
+    },
+    {
+      "a": 123197.369,
+      "b": 123687.102,
+      "order": [
+        "a",
+        "b"
+      ],
+      "output_artifacts": {
+        "a": "calibration-048-a.stdout",
+        "b": "calibration-048-b.stdout"
+      },
+      "pair": 48,
+      "relative_difference": -0.003967305015308094
+    },
+    {
+      "a": 123596.483,
+      "b": 124048.867,
+      "order": [
+        "a",
+        "b"
+      ],
+      "output_artifacts": {
+        "a": "calibration-049-a.stdout",
+        "b": "calibration-049-b.stdout"
+      },
+      "pair": 49,
+      "relative_difference": -0.0036534826920837037
+    },
+    {
+      "a": 124123.336,
+      "b": 123176.551,
+      "order": [
+        "b",
+        "a"
+      ],
+      "output_artifacts": {
+        "a": "calibration-050-a.stdout",
+        "b": "calibration-050-b.stdout"
+      },
+      "pair": 50,
+      "relative_difference": 0.007656978832343656
+    }
+  ],
+  "seed": 20261001,
+  "unit": "nanoseconds",
+  "warmup_iterations": 5
+}

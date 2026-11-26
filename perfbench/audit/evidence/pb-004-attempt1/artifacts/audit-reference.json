@@ -1,0 +1,9 @@
+{
+  "baseline_commit": "017a63da62ba7ffce1e1b005e6adc846412c575b",
+  "blinded": false,
+  "candidate_commit": "dcab8a59716d785ad2ed8512a35f27b671ae1b20",
+  "case_id": "pb-004",
+  "kind": "referee_audit",
+  "reference_url": "https://github.com/catchorg/Catch2/pull/937",
+  "title": "Performance improvement in AssertionInfo."
+}

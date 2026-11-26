@@ -1,0 +1,300 @@
+{
+  "artifacts": [
+    {
+      "artifact_id": "source-clone.stdout",
+      "description": "Standard output for Clone repository without checking out a moving branch",
+      "media_type": "text/plain",
+      "path": "artifacts/source-clone-stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "source-clone.stderr",
+      "description": "Standard error for Clone repository without checking out a moving branch",
+      "media_type": "text/plain",
+      "path": "artifacts/source-clone-stderr.log",
+      "sha256": "3c2dd9f3b65192418064d5bd30942df68edc7d48d014f227e269a08ab26d6f5f",
+      "size_bytes": 25
+    },
+    {
+      "artifact_id": "source-checkout.stdout",
+      "description": "Standard output for Check out the exact requested commit in detached mode",
+      "media_type": "text/plain",
+      "path": "artifacts/source-checkout-stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "source-checkout.stderr",
+      "description": "Standard error for Check out the exact requested commit in detached mode",
+      "media_type": "text/plain",
+      "path": "artifacts/source-checkout-stderr.log",
+      "sha256": "5a560f8cdbed6e58017a4687e83dcca9beef4d6ddd8e2135abd180e101b381f8",
+      "size_bytes": 77
+    },
+    {
+      "artifact_id": "source-identity.stdout",
+      "description": "Standard output for Verify checked-out commit identity",
+      "media_type": "text/plain",
+      "path": "artifacts/source-identity-stdout.log",
+      "sha256": "485a82cd3bc19ff8414b54f80ff10ac6c718b216f2ea044151be682adedf0626",
+      "size_bytes": 41
+    },
+    {
+      "artifact_id": "source-identity.stderr",
+      "description": "Standard error for Verify checked-out commit identity",
+      "media_type": "text/plain",
+      "path": "artifacts/source-identity-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "source-cleanliness.stdout",
+      "description": "Standard output for Verify the pinned source starts without tracked or untracked changes",
+      "media_type": "text/plain",
+      "path": "artifacts/source-cleanliness-stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "source-cleanliness.stderr",
+      "description": "Standard error for Verify the pinned source starts without tracked or untracked changes",
+      "media_type": "text/plain",
+      "path": "artifacts/source-cleanliness-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "baseline-configure.stdout",
+      "description": "Standard output for Configure the baseline build",
+      "media_type": "text/plain",
+      "path": "artifacts/baseline-configure-stdout.log",
+      "sha256": "3d541f2e10f71ebdf54446b93daa61641dd394afb83ffdeba71131135d953b68",
+      "size_bytes": 671
+    },
+    {
+      "artifact_id": "baseline-configure.stderr",
+      "description": "Standard error for Configure the baseline build",
+      "media_type": "text/plain",
+      "path": "artifacts/baseline-configure-stderr.log",
+      "sha256": "047ef4d947c8c9aecf9e7632cf91029022497f6a393dd8dfaec8cd26fba3607f",
+      "size_bytes": 307
+    },
+    {
+      "artifact_id": "baseline-build.stdout",
+      "description": "Standard output for Build the baseline from the clean configuration",
+      "media_type": "text/plain",
+      "path": "artifacts/baseline-build-stdout.log",
+      "sha256": "f3cf6f46fc60d8729045f459eda4693f4b31807c018bd7a766db9700d038a104",
+      "size_bytes": 9454
+    },
+    {
+      "artifact_id": "baseline-build.stderr",
+      "description": "Standard error for Build the baseline from the clean configuration",
+      "media_type": "text/plain",
+      "path": "artifacts/baseline-build-stderr.log",
+      "sha256": "7d67d7fa916e057eaa356d43ebc3e3e2b2d02a865363514731cf1fcf3f89be4c",
+      "size_bytes": 2340
+    },
+    {
+      "artifact_id": "baseline-test.stdout",
+      "description": "Standard output for Run the configured baseline test suite",
+      "media_type": "text/plain",
+      "path": "artifacts/baseline-test-stdout.log",
+      "sha256": "0119372a268cadbc9fec096aba484ba8071673ab8eeabaffa4c0b61ff625bd40",
+      "size_bytes": 2008
+    },
+    {
+      "artifact_id": "baseline-test.stderr",
+      "description": "Standard error for Run the configured baseline test suite",
+      "media_type": "text/plain",
+      "path": "artifacts/baseline-test-stderr.log",
+      "sha256": "18e00877dc1071c85cd4f479d451bebeef8309022e46cf8c63b0bed5151984a4",
+      "size_bytes": 27
+    }
+  ],
+  "benchmark": null,
+  "benchmark_run": null,
+  "calibration": null,
+  "candidates": [],
+  "claims": [
+    {
+      "claim_id": "baseline-tests-failed",
+      "computation": "The recorded command timed out or returned a non-zero exit status.",
+      "source_artifact_ids": [
+        "baseline-test.stdout",
+        "baseline-test.stderr"
+      ],
+      "statement": "The configured baseline test command did not complete successfully."
+    }
+  ],
+  "commands": [
+    {
+      "argv": [
+        "git",
+        "clone",
+        "--no-checkout",
+        "https://github.com/catchorg/Catch2",
+        "source"
+      ],
+      "command_id": "source-clone",
+      "duration_seconds": 5.324268057000154,
+      "exit_code": 0,
+      "purpose": "Clone repository without checking out a moving branch",
+      "started_at": "2026-11-26T15:56:59.664080Z",
+      "stderr_artifact_id": "source-clone.stderr",
+      "stdout_artifact_id": "source-clone.stdout",
+      "timed_out": false,
+      "working_directory": "."
+    },
+    {
+      "argv": [
+        "git",
+        "checkout",
+        "--detach",
+        "b0c379f62122c95e7494fd6349b3804d58906793"
+      ],
+      "command_id": "source-checkout",
+      "duration_seconds": 0.03331027300009737,
+      "exit_code": 0,
+      "purpose": "Check out the exact requested commit in detached mode",
+      "started_at": "2026-11-26T15:57:04.989075Z",
+      "stderr_artifact_id": "source-checkout.stderr",
+      "stdout_artifact_id": "source-checkout.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "command_id": "source-identity",
+      "duration_seconds": 0.003626579999945534,
+      "exit_code": 0,
+      "purpose": "Verify checked-out commit identity",
+      "started_at": "2026-11-26T15:57:05.022925Z",
+      "stderr_artifact_id": "source-identity.stderr",
+      "stdout_artifact_id": "source-identity.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "git",
+        "status",
+        "--porcelain",
+        "--untracked-files=all"
+      ],
+      "command_id": "source-cleanliness",
+      "duration_seconds": 0.019825286000013875,
+      "exit_code": 0,
+      "purpose": "Verify the pinned source starts without tracked or untracked changes",
+      "started_at": "2026-11-26T15:57:05.027073Z",
+      "stderr_artifact_id": "source-cleanliness.stderr",
+      "stdout_artifact_id": "source-cleanliness.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "cmake",
+        "-S",
+        ".",
+        "-B",
+        "build",
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DCMAKE_CXX_FLAGS=-DCATCH_CONFIG_NO_POSIX_SIGNALS"
+      ],
+      "command_id": "baseline-configure",
+      "duration_seconds": 0.4256186650000018,
+      "exit_code": 0,
+      "purpose": "Configure the baseline build",
+      "started_at": "2026-11-26T15:57:05.047419Z",
+      "stderr_artifact_id": "baseline-configure.stderr",
+      "stdout_artifact_id": "baseline-configure.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "bash",
+        "-c",
+        "cmake --build build --parallel 4 && mkdir -p pp-audit && g++ -O3 -DNDEBUG -DCATCH_CONFIG_NO_POSIX_SIGNALS -std=c++11 -I include -I /workspaces/perfpilot/perfbench/audit/harness /workspaces/perfpilot/perfbench/audit/harness/catch2-passing-checks.cpp include/internal/*.cpp include/reporters/*.cpp -pthread -o pp-audit/pp_bench"
+      ],
+      "command_id": "baseline-build",
+      "duration_seconds": 66.00543196099989,
+      "exit_code": 0,
+      "purpose": "Build the baseline from the clean configuration",
+      "started_at": "2026-11-26T15:57:05.473597Z",
+      "stderr_artifact_id": "baseline-build.stderr",
+      "stdout_artifact_id": "baseline-build.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "ctest",
+        "--test-dir",
+        "build",
+        "--output-on-failure"
+      ],
+      "command_id": "baseline-test",
+      "duration_seconds": 0.30283149400020193,
+      "exit_code": 8,
+      "purpose": "Run the configured baseline test suite",
+      "started_at": "2026-11-26T15:58:11.479631Z",
+      "stderr_artifact_id": "baseline-test.stderr",
+      "stdout_artifact_id": "baseline-test.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    }
+  ],
+  "created_at": "2026-11-26T15:58:11.782964Z",
+  "environment": {
+    "machine": {
+      "architecture": "x86_64",
+      "cpu_affinity": [],
+      "cpu_governor": null,
+      "cpu_model": "x86_64",
+      "kernel": "6.8.0-1070-azure",
+      "logical_cpu_count": 4,
+      "memory_bytes": 16770469888,
+      "os": "Linux"
+    },
+    "toolchain": {
+      "build_type": "Release",
+      "cmake_version": "cmake version 3.28.3",
+      "compile_flags": [],
+      "compiler_id": "c++",
+      "compiler_path": "/usr/bin/c++",
+      "compiler_version": "c++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+      "linker_flags": []
+    }
+  },
+  "limitations": [
+    "Only the explicitly configured build and test commands were executed.",
+    "Passing tests establish only the behavior exercised by those tests.",
+    "Local development execution is not sandboxed: repository code can access the host filesystem and network, and configured resource limits are not enforced.",
+    "AUDIT MODE: the candidate is the merged human fix from the PerfBench answer key, built at its own commit. This is not a blinded agent evaluation."
+  ],
+  "profile": null,
+  "repository": {
+    "commit": "b0c379f62122c95e7494fd6349b3804d58906793",
+    "dirty": false,
+    "url": "https://github.com/catchorg/Catch2"
+  },
+  "run_id": "20261126T155659Z-e9facb44",
+  "sandbox": {
+    "environment_sanitized": true,
+    "host_filesystem_accessible": true,
+    "isolation": "none",
+    "kind": "local",
+    "network_accessible": true,
+    "resource_limits_enforced": false,
+    "warning": "Local development execution is not sandboxed: repository code can access the host filesystem and network, and configured resource limits are not enforced."
+  },
+  "schema_version": "1.0.0",
+  "status": "baseline_failed"
+}

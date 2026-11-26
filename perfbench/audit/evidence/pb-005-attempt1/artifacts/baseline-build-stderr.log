@@ -1,0 +1,21 @@
+/tmp/audit-bundles/pb-005-attempt1/workspace/source/projects/SelfTest/UsageTests/Misc.tests.cpp: In function ‘void {anonymous}::MiscTests::____C_A_T_C_H____T_E_S_T____77()’:
+/tmp/audit-bundles/pb-005-attempt1/workspace/source/projects/SelfTest/UsageTests/Misc.tests.cpp:304:29: warning: type qualifiers ignored on cast result type [-Wignored-qualifiers]
+  304 |         wchar_t * const s = const_cast<wchar_t* const>( L"wide load" );
+      |                             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/audit-bundles/pb-005-attempt1/workspace/source/include/internal/catch_fatal_condition.cpp:17:10: warning: ‘void {anonymous}::reportFatal(const char*)’ defined but not used [-Wunused-function]
+   17 |     void reportFatal( char const * const message ) {
+      |          ^~~~~~~~~~~
+In file included from /tmp/audit-bundles/pb-005-attempt1/workspace/source/include/internal/catch_clara.h:26,
+                 from /tmp/audit-bundles/pb-005-attempt1/workspace/source/include/internal/catch_commandline.h:12,
+                 from /tmp/audit-bundles/pb-005-attempt1/workspace/source/include/internal/catch_commandline.cpp:9:
+/tmp/audit-bundles/pb-005-attempt1/workspace/source/include/internal/../external/clara.hpp: In member function ‘Catch::clara::detail::ParserResult Catch::clara::detail::BoundLambda<L>::setValue(const std::string&) [with L = Catch::makeCommandLineParser(ConfigData&)::<lambda(bool)>]’:
+/tmp/audit-bundles/pb-005-attempt1/workspace/source/include/internal/../external/clara.hpp:751:17: warning: ‘temp’ may be used uninitialized [-Wmaybe-uninitialized]
+  751 |         ArgType temp;
+      |                 ^~~~
+/tmp/audit-bundles/pb-005-attempt1/workspace/source/include/internal/../external/clara.hpp: In member function ‘virtual Catch::clara::detail::ParserResult Catch::clara::detail::BoundFlagRefBase::setValue(const std::string&)’:
+/tmp/audit-bundles/pb-005-attempt1/workspace/source/include/internal/../external/clara.hpp:686:24: warning: ‘flag’ may be used uninitialized [-Wmaybe-uninitialized]
+  686 |                 setFlag( flag );
+      |                 ~~~~~~~^~~~~~~~
+/tmp/audit-bundles/pb-005-attempt1/workspace/source/include/internal/../external/clara.hpp:683:18: note: ‘flag’ was declared here
+  683 |             bool flag;
+      |                  ^~~~

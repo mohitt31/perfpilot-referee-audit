@@ -1,0 +1,39 @@
+-- cmake version 3.28.3
+-- The CXX compiler identification is GNU 13.3.0
+-- The C compiler identification is GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Building a dynamic library.
+-- Library output directory (does not apply to Visual Studio): /tmp/audit-bundles/pb-002-attempt2/workspace/source/build
+-- /tmp/audit-bundles/pb-002-attempt2/workspace/source/dependencies/cJSON/.git does not exist. Initializing cJSON submodule ...
+Submodule path 'cJSON': checked out 'c69134d01746dcf551dd7724b4edb12f922eb0d1'
+-- /tmp/audit-bundles/pb-002-attempt2/workspace/source/dependencies/fastjson/.git does not exist. Initializing fastjson submodule ...
+Submodule path 'fastjson': checked out '485f994a61a64ac73fa6a40d4d639b99b463563b'
+-- /tmp/audit-bundles/pb-002-attempt2/workspace/source/dependencies/gason/.git does not exist. Initializing gason submodule ...
+Submodule path 'gason': checked out '7aee524189da1c1ecd19f67981e3d903dae25470'
+-- /tmp/audit-bundles/pb-002-attempt2/workspace/source/dependencies/jsmn/.git does not exist. Initializing jsmn submodule ...
+Submodule path 'jsmn': checked out '18e9fe42cbfe21d65076f5c77ae2be379ad1270f'
+-- /tmp/audit-bundles/pb-002-attempt2/workspace/source/dependencies/json/.git does not exist. Initializing json submodule ...
+Submodule path 'json': checked out 'a015b78e81c859b88840cb0cd4001ce1fe5e7865'
+-- /tmp/audit-bundles/pb-002-attempt2/workspace/source/dependencies/json11/.git does not exist. Initializing json11 submodule ...
+Submodule path 'json11': checked out 'ec4e45219af1d7cde3d58b49ed762376fccf1ace'
+-- /tmp/audit-bundles/pb-002-attempt2/workspace/source/dependencies/rapidjson/.git does not exist. Initializing rapidjson submodule ...
+Submodule path 'rapidjson': checked out 'b32cd9421c5e3cbe183a99b6537ce11441e50656'
+-- /tmp/audit-bundles/pb-002-attempt2/workspace/source/dependencies/sajson/.git does not exist. Initializing sajson submodule ...
+Submodule path 'sajson': checked out '2dcfd350586375f9910f74821d4f07d67ae455ba'
+-- /tmp/audit-bundles/pb-002-attempt2/workspace/source/dependencies/ujson4c/.git does not exist. Initializing ujson4c submodule ...
+Submodule path 'ujson4c': checked out 'e14f3fd5207fe30d1bdea723f260609e69d1abfa'
+-- Configuring done (44.3s)
+-- Generating done (0.1s)
+-- Build files have been written to: /tmp/audit-bundles/pb-002-attempt2/workspace/source/build

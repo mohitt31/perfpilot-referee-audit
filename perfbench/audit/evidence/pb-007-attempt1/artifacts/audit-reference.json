@@ -1,0 +1,9 @@
+{
+  "baseline_commit": "083d6c0d2f20adde6b3920247da1e7cf2cbace37",
+  "blinded": false,
+  "candidate_commit": "1d74f1d7c9a3e0edbfeda9eefcf51995dbf6b3d2",
+  "case_id": "pb-007",
+  "kind": "referee_audit",
+  "reference_url": "https://github.com/gabime/spdlog/pull/196",
+  "title": "Performance improvement of stdout sink"
+}

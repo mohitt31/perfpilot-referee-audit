@@ -1,0 +1,1 @@
+{"benchmark":"simdjson_numbers_type_scan","elapsed_ns":125320607,"repetitions":1000,"batches_ns":[125320607,125813786,126026412,126152017,125184714,124901987,124770101]}

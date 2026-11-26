@@ -1,0 +1,110 @@
+[  4%] Building C object dependencies/CMakeFiles/competition-ujson4c.dir/ujson4c/src/ujdecode.c.o
+[  4%] Building CXX object tests/CMakeFiles/numberparsingcheck.dir/numberparsingcheck.cpp.o
+[  4%] Building CXX object src/CMakeFiles/simdjson.dir/simdjson.cpp.o
+[  5%] Building CXX object tests/CMakeFiles/stringparsingcheck.dir/stringparsingcheck.cpp.o
+[  7%] Linking C static library libcompetition-ujson4c.a
+[  7%] Built target competition-ujson4c
+[  8%] Linking CXX executable stringparsingcheck
+[  8%] Built target stringparsingcheck
+[  9%] Linking CXX shared library ../libsimdjson.so
+[  9%] Built target simdjson
+[ 12%] Building CXX object tools/CMakeFiles/json2json.dir/json2json.cpp.o
+[ 12%] Building CXX object tools/CMakeFiles/minify.dir/minify.cpp.o
+[ 14%] Building CXX object tools/CMakeFiles/jsonstats.dir/jsonstats.cpp.o
+[ 15%] Linking CXX executable numberparsingcheck
+[ 15%] Built target numberparsingcheck
+[ 16%] Building CXX object tests/CMakeFiles/basictests.dir/basictests.cpp.o
+[ 18%] Linking CXX executable minify
+[ 19%] Linking CXX executable jsonstats
+[ 19%] Built target minify
+[ 19%] Built target jsonstats
+[ 21%] Building CXX object tests/CMakeFiles/errortests.dir/errortests.cpp.o
+[ 22%] Building CXX object tests/CMakeFiles/integer_tests.dir/integer_tests.cpp.o
+[ 23%] Linking CXX executable json2json
+[ 23%] Built target json2json
+[ 25%] Building CXX object tests/CMakeFiles/jsoncheck.dir/jsoncheck.cpp.o
+[ 26%] Linking CXX executable integer_tests
+[ 28%] Linking CXX executable jsoncheck
+[ 28%] Built target integer_tests
+[ 29%] Building CXX object tests/CMakeFiles/parse_many_test.dir/parse_many_test.cpp.o
+[ 29%] Built target jsoncheck
+[ 30%] Building CXX object tests/CMakeFiles/pointercheck.dir/pointercheck.cpp.o
+[ 32%] Linking CXX executable errortests
+[ 32%] Built target errortests
+[ 33%] Building CXX object tests/CMakeFiles/extracting_values_example.dir/extracting_values_example.cpp.o
+[ 35%] Linking CXX executable parse_many_test
+[ 35%] Built target parse_many_test
+[ 35%] Building CXX object tests/CMakeFiles/allparserscheckfile.dir/allparserscheckfile.cpp.o
+[ 36%] Linking CXX executable pointercheck
+[ 38%] Linking CXX executable extracting_values_example
+[ 38%] Built target pointercheck
+[ 38%] Built target extracting_values_example
+[ 39%] Building CXX object examples/quickstart/CMakeFiles/quickstart.dir/quickstart.cpp.o
+[ 40%] Building CXX object examples/quickstart/CMakeFiles/quickstart_noexceptions.dir/quickstart_noexceptions.cpp.o
+[ 42%] Linking CXX executable quickstart_noexceptions
+[ 43%] Linking CXX executable quickstart
+[ 43%] Built target quickstart_noexceptions
+[ 45%] Building CXX object benchmark/CMakeFiles/get_corpus_benchmark.dir/get_corpus_benchmark.cpp.o
+[ 45%] Built target quickstart
+[ 46%] Building CXX object benchmark/CMakeFiles/perfdiff.dir/perfdiff.cpp.o
+[ 47%] Linking CXX executable perfdiff
+[ 49%] Linking CXX executable basictests
+[ 49%] Built target perfdiff
+[ 50%] Linking CXX executable get_corpus_benchmark
+[ 50%] Built target basictests
+[ 52%] Building CXX object benchmark/CMakeFiles/parse.dir/parse.cpp.o
+[ 53%] Building CXX object benchmark/CMakeFiles/parse_stream.dir/parse_stream.cpp.o
+[ 53%] Built target get_corpus_benchmark
+[ 54%] Building CXX object benchmark/CMakeFiles/statisticalmodel.dir/statisticalmodel.cpp.o
+[ 56%] Linking CXX executable statisticalmodel
+[ 57%] Linking CXX executable parse_stream
+[ 57%] Built target statisticalmodel
+[ 59%] Building CXX object benchmark/CMakeFiles/parse_noutf8validation.dir/parse.cpp.o
+[ 59%] Built target parse_stream
+[ 60%] Building CXX object benchmark/CMakeFiles/parse_nonumberparsing.dir/parse.cpp.o
+[ 61%] Linking CXX executable parse
+[ 61%] Built target parse
+[ 63%] Building CXX object benchmark/CMakeFiles/parse_nostringparsing.dir/parse.cpp.o
+[ 64%] Linking CXX executable parse_nonumberparsing
+[ 64%] Built target parse_nonumberparsing
+[ 67%] Building CXX object benchmark/CMakeFiles/distinctuseridcompetition.dir/distinctuseridcompetition.cpp.o
+[ 67%] Linking CXX executable parse_noutf8validation
+[ 67%] Built target parse_noutf8validation
+[ 67%] Building CXX object benchmark/CMakeFiles/minifiercompetition.dir/minifiercompetition.cpp.o
+[ 69%] Linking CXX executable parse_nostringparsing
+[ 69%] Built target parse_nostringparsing
+[ 70%] Building CXX object benchmark/CMakeFiles/parseandstatcompetition.dir/parseandstatcompetition.cpp.o
+[ 71%] Linking CXX executable distinctuseridcompetition
+[ 71%] Built target distinctuseridcompetition
+[ 73%] Building CXX object benchmark/CMakeFiles/parsingcompetition.dir/parsingcompetition.cpp.o
+[ 74%] Linking CXX executable minifiercompetition
+[ 74%] Built target minifiercompetition
+[ 76%] Building CXX object benchmark/CMakeFiles/allparsingcompetition.dir/parsingcompetition.cpp.o
+[ 77%] Linking CXX executable allparserscheckfile
+[ 77%] Built target allparserscheckfile
+[ 78%] Building CXX object fuzz/CMakeFiles/fuzz_parser.dir/fuzz_parser.cpp.o
+[ 80%] Linking CXX executable parseandstatcompetition
+[ 80%] Built target parseandstatcompetition
+[ 81%] Building CXX object fuzz/CMakeFiles/fuzz_minify.dir/fuzz_minify.cpp.o
+[ 83%] Building CXX object fuzz/CMakeFiles/fuzz_parser.dir/main.cpp.o
+[ 84%] Linking CXX executable fuzz_parser
+[ 84%] Built target fuzz_parser
+[ 85%] Building CXX object fuzz/CMakeFiles/fuzz_minify.dir/main.cpp.o
+[ 87%] Building CXX object fuzz/CMakeFiles/fuzz_dump.dir/fuzz_dump.cpp.o
+[ 88%] Linking CXX executable fuzz_minify
+[ 88%] Built target fuzz_minify
+[ 90%] Building CXX object fuzz/CMakeFiles/fuzz_print_json.dir/fuzz_print_json.cpp.o
+[ 91%] Building CXX object fuzz/CMakeFiles/fuzz_dump.dir/main.cpp.o
+[ 92%] Building CXX object fuzz/CMakeFiles/fuzz_print_json.dir/main.cpp.o
+[ 94%] Linking CXX executable fuzz_dump
+[ 94%] Built target fuzz_dump
+[ 95%] Building CXX object fuzz/CMakeFiles/fuzz_dump_raw_tape.dir/fuzz_dump_raw_tape.cpp.o
+[ 97%] Linking CXX executable fuzz_print_json
+[ 97%] Built target fuzz_print_json
+[ 97%] Building CXX object fuzz/CMakeFiles/fuzz_dump_raw_tape.dir/main.cpp.o
+[ 98%] Linking CXX executable fuzz_dump_raw_tape
+[ 98%] Built target fuzz_dump_raw_tape
+[ 98%] Linking CXX executable parsingcompetition
+[ 98%] Built target parsingcompetition
+[100%] Linking CXX executable allparsingcompetition
+[100%] Built target allparsingcompetition

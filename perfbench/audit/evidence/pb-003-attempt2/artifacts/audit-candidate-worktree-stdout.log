@@ -1,0 +1,1 @@
+HEAD is now at befa6423b This massively improves the performance of tight loops relying on a type() call. (#721)

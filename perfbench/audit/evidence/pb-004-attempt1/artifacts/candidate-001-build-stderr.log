@@ -1,0 +1,18 @@
+In file included from /tmp/audit-bundles/pb-004-attempt1/workspace/candidates/candidate-001/include/catch.hpp:34,
+                 from /tmp/audit-bundles/pb-004-attempt1/workspace/candidates/candidate-001/projects/SelfTest/ExceptionTests.cpp:9:
+/tmp/audit-bundles/pb-004-attempt1/workspace/candidates/candidate-001/projects/SelfTest/ExceptionTests.cpp: In function ‘void ____C_A_T_C_H____T_E_S_T____0()’:
+/tmp/audit-bundles/pb-004-attempt1/workspace/candidates/candidate-001/projects/SelfTest/ExceptionTests.cpp:35:43: warning: catching polymorphic type ‘class std::domain_error’ by value [-Wcatch-value=]
+   35 |     REQUIRE_THROWS_AS( thisThrows(), std::domain_error );
+      |                                           ^~~~~~~~~~~~
+/tmp/audit-bundles/pb-004-attempt1/workspace/candidates/candidate-001/projects/SelfTest/ExceptionTests.cpp: In function ‘void ____C_A_T_C_H____T_E_S_T____2()’:
+/tmp/audit-bundles/pb-004-attempt1/workspace/candidates/candidate-001/projects/SelfTest/ExceptionTests.cpp:43:46: warning: catching polymorphic type ‘class std::domain_error’ by value [-Wcatch-value=]
+   43 |     CHECK_THROWS_AS( thisDoesntThrow(), std::domain_error );
+      |                                              ^~~~~~~~~~~~
+/tmp/audit-bundles/pb-004-attempt1/workspace/candidates/candidate-001/projects/SelfTest/ExceptionTests.cpp: In function ‘void ____C_A_T_C_H____T_E_S_T____31()’:
+/tmp/audit-bundles/pb-004-attempt1/workspace/candidates/candidate-001/projects/SelfTest/ExceptionTests.cpp:174:44: warning: catching polymorphic type ‘class std::exception’ by value [-Wcatch-value=]
+  174 |     REQUIRE_THROWS_AS( throwCustom(), std::exception );
+      |                                            ^~~~~~~~~
+/tmp/audit-bundles/pb-004-attempt1/workspace/candidates/candidate-001/projects/SelfTest/MiscTests.cpp: In function ‘void ____C_A_T_C_H____T_E_S_T____76()’:
+/tmp/audit-bundles/pb-004-attempt1/workspace/candidates/candidate-001/projects/SelfTest/MiscTests.cpp:328:29: warning: type qualifiers ignored on cast result type [-Wignored-qualifiers]
+  328 |         wchar_t * const s = const_cast<wchar_t* const>( L"wide load" );
+      |                             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

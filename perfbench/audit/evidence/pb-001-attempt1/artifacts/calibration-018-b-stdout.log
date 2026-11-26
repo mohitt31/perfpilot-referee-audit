@@ -1,0 +1,1 @@
+{"benchmark":"fmt_format_to_n_4k_string","elapsed_ns":41322698,"repetitions":200000,"batches_ns":[41573185,41370478,41488518,40735023,41281852,41322698,41079856]}

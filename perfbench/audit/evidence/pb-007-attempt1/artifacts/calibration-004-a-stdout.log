@@ -1,0 +1,1 @@
+{"benchmark":"spdlog_stdout_sink_info","elapsed_ns":85671979,"repetitions":50000,"batches_ns":[85489529,85699530,90667391,98902041,85648155,85619131,85671979]}

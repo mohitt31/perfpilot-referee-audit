@@ -1,0 +1,9 @@
+{
+  "baseline_commit": "326c175dcb07f1bc0c2adc55d8efe19fed8f9ea6",
+  "blinded": false,
+  "candidate_commit": "befa6423be153fd468f4c3e5130009301b288749",
+  "case_id": "pb-003",
+  "kind": "referee_audit",
+  "reference_url": "https://github.com/simdjson/simdjson/pull/721",
+  "title": "This massively improves the performance of tight loops relying on a type() call."
+}

@@ -1,0 +1,12 @@
+[  1%] Building CXX object test/CMakeFiles/catch_main.dir/src/unit.cpp.o
+[  1%] Built target catch_main
+[  2%] Building CXX object test/CMakeFiles/test-alt-string.dir/src/unit-alt-string.cpp.o
+[  3%] Building CXX object test/CMakeFiles/test-bson.dir/src/unit-bson.cpp.o
+[  4%] Building CXX object test/CMakeFiles/test-allocator.dir/src/unit-allocator.cpp.o
+[  6%] Building CXX object test/CMakeFiles/test-algorithms.dir/src/unit-algorithms.cpp.o
+[  7%] Linking CXX executable test-alt-string
+[  7%] Built target test-alt-string
+[  8%] Linking CXX executable test-algorithms
+[  8%] Built target test-algorithms
+[  9%] Linking CXX executable test-bson
+[  9%] Built target test-bson

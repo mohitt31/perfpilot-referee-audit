@@ -1,0 +1,60 @@
+In file included from main.cpp:2:
+catch.hpp: In member function ‘bool Catch::TestSpec::Filter::matches(const Catch::TestCaseInfo&) const’:
+catch.hpp:2913:17: warning: this ‘for’ clause does not guard... [-Wmisleading-indentation]
+ 2913 |                 for( std::vector<Ptr<Pattern> >::const_iterator it = m_patterns.begin(), itEnd = m_patterns.end(); it != itEnd; ++it )
+      |                 ^~~
+catch.hpp:2916:21: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘for’
+ 2916 |                     return true;
+      |                     ^~~~~~
+In file included from includes.h:10,
+                 from format.cpp:2:
+format.cpp: In function ‘void ____C_A_T_C_H____T_E_S_T____69()’:
+format.cpp:76:17: warning: catching polymorphic type ‘class spdlog::spdlog_ex’ by value [-Wcatch-value=]
+   76 |         spdlog::spdlog_ex);
+      |                 ^~~~~~~~~
+catch.hpp:1642:20: note: in definition of macro ‘INTERNAL_CATCH_THROWS_AS’
+ 1642 |             catch( exceptionType ) { \
+      |                    ^~~~~~~~~~~~~
+format.cpp:74:5: note: in expansion of macro ‘REQUIRE_THROWS_AS’
+   74 |     REQUIRE_THROWS_AS(
+      |     ^~~~~~~~~~~~~~~~~
+format.cpp:80:17: warning: catching polymorphic type ‘class spdlog::spdlog_ex’ by value [-Wcatch-value=]
+   80 |         spdlog::spdlog_ex);
+      |                 ^~~~~~~~~
+catch.hpp:1642:20: note: in definition of macro ‘INTERNAL_CATCH_THROWS_AS’
+ 1642 |             catch( exceptionType ) { \
+      |                    ^~~~~~~~~~~~~
+format.cpp:78:5: note: in expansion of macro ‘REQUIRE_THROWS_AS’
+   78 |     REQUIRE_THROWS_AS(
+      |     ^~~~~~~~~~~~~~~~~
+format.cpp:84:17: warning: catching polymorphic type ‘class spdlog::spdlog_ex’ by value [-Wcatch-value=]
+   84 |         spdlog::spdlog_ex);
+      |                 ^~~~~~~~~
+catch.hpp:1642:20: note: in definition of macro ‘INTERNAL_CATCH_THROWS_AS’
+ 1642 |             catch( exceptionType ) { \
+      |                    ^~~~~~~~~~~~~
+format.cpp:82:5: note: in expansion of macro ‘REQUIRE_THROWS_AS’
+   82 |     REQUIRE_THROWS_AS(
+      |     ^~~~~~~~~~~~~~~~~
+In file included from includes.h:10,
+                 from registry.cpp:1:
+registry.cpp: In function ‘void ____C_A_T_C_H____T_E_S_T____5()’:
+registry.cpp:11:89: warning: catching polymorphic type ‘class spdlog::spdlog_ex’ by value [-Wcatch-value=]
+   11 |     REQUIRE_THROWS_AS(spdlog::create<spdlog::sinks::null_sink_mt>(logger_name), spdlog::spdlog_ex);
+      |                                                                                         ^~~~~~~~~
+catch.hpp:1642:20: note: in definition of macro ‘INTERNAL_CATCH_THROWS_AS’
+ 1642 |             catch( exceptionType ) { \
+      |                    ^~~~~~~~~~~~~
+registry.cpp:11:5: note: in expansion of macro ‘REQUIRE_THROWS_AS’
+   11 |     REQUIRE_THROWS_AS(spdlog::create<spdlog::sinks::null_sink_mt>(logger_name), spdlog::spdlog_ex);
+      |     ^~~~~~~~~~~~~~~~~
+registry.cpp: In function ‘void ____C_A_T_C_H____T_E_S_T____15()’:
+registry.cpp:22:89: warning: catching polymorphic type ‘class spdlog::spdlog_ex’ by value [-Wcatch-value=]
+   22 |     REQUIRE_THROWS_AS(spdlog::create<spdlog::sinks::null_sink_mt>(logger_name), spdlog::spdlog_ex);
+      |                                                                                         ^~~~~~~~~
+catch.hpp:1642:20: note: in definition of macro ‘INTERNAL_CATCH_THROWS_AS’
+ 1642 |             catch( exceptionType ) { \
+      |                    ^~~~~~~~~~~~~
+registry.cpp:22:5: note: in expansion of macro ‘REQUIRE_THROWS_AS’
+   22 |     REQUIRE_THROWS_AS(spdlog::create<spdlog::sinks::null_sink_mt>(logger_name), spdlog::spdlog_ex);
+      |     ^~~~~~~~~~~~~~~~~

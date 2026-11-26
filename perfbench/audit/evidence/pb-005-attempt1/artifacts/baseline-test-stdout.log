@@ -1,0 +1,63 @@
+Internal ctest changing into directory: /tmp/audit-bundles/pb-005-attempt1/workspace/source/build
+Test project /tmp/audit-bundles/pb-005-attempt1/workspace/source/build
+    Start 1: RunTests
+1/4 Test #1: RunTests .........................   Passed    0.01 sec
+    Start 2: ListTests
+2/4 Test #2: ListTests ........................   Passed    0.00 sec
+    Start 3: ListTags
+3/4 Test #3: ListTags .........................   Passed    0.00 sec
+    Start 4: ApprovalTests
+4/4 Test #4: ApprovalTests ....................***Failed  Error regular expression found in output. Regex=[Results differed]  0.27 sec
+/tmp/audit-bundles/pb-005-attempt1/workspace/source/scripts/approvalTests.py:119: SyntaxWarning: "\g" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\g"? A raw string is also an option.
+  line = specialCaseParser.sub('file:\g<1>', line)
+Running approvals against executable:
+  /tmp/audit-bundles/pb-005-attempt1/workspace/source/build/SelfTest
+
+console.std:
+  [92mResults matched
+[0m
+
+console.sw:
+--- console.sw.approved.txt
+
++++ console.sw.unapproved.txt
+
+-  REQUIRE( INFINITY == Approx(INFINITY) )
++  REQUIRE( (__builtin_inff ()) == Approx((__builtin_inff ())) )
+-  REQUIRE( INFINITY == Approx(INFINITY) )
++  REQUIRE( (__builtin_inff ()) == Approx((__builtin_inff ())) )
+  
+****************************
+  [91mResults differed
+[0m
+
+console.swa4:
+  [92mResults matched
+[0m
+
+junit.sw:
+  [92mResults matched
+[0m
+
+xml.sw:
+--- xml.sw.approved.txt
+
++++ xml.sw.unapproved.txt
+
+-          INFINITY == Approx(INFINITY)
++          (__builtin_inff ()) == Approx((__builtin_inff ()))
+-          INFINITY == Approx(INFINITY)
++          (__builtin_inff ()) == Approx((__builtin_inff ()))
+  
+****************************
+  [91mResults differed
+[0m
+If these differences are expected, run approve.py to approve new baselines.
+
+
+75% tests passed, 1 tests failed out of 4
+
+Total Test time (real) =   0.29 sec
+
+The following tests FAILED:
+	  4 - ApprovalTests (Failed)

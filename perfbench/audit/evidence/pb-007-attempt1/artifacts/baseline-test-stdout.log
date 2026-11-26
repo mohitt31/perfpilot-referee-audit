@@ -1,0 +1,13 @@
+make: Entering directory '/tmp/audit-bundles/pb-007-attempt1/workspace/source/tests'
+g++ -Wall  -pedantic -std=c++11 -pthread -O2 -I../include -c -o file_helper.o file_helper.cpp
+g++ -Wall  -pedantic -std=c++11 -pthread -O2 -I../include -c -o file_log.o file_log.cpp
+g++ -Wall  -pedantic -std=c++11 -pthread -O2 -I../include -c -o format.o format.cpp
+g++ -Wall  -pedantic -std=c++11 -pthread -O2 -I../include -c -o main.o main.cpp
+g++ -Wall  -pedantic -std=c++11 -pthread -O2 -I../include -c -o registry.o registry.cpp
+g++ -Wall  -pedantic -std=c++11 -pthread -O2 -I../include -c -o utils.o utils.cpp
+g++ -Wall  -pedantic -std=c++11 -pthread -O2 -I../include -pthread -o tests file_helper.o file_log.o format.o main.o registry.o utils.o
+mkdir -p logs
+make: Leaving directory '/tmp/audit-bundles/pb-007-attempt1/workspace/source/tests'
+===============================================================================
+All tests passed (42 assertions in 17 test cases)
+

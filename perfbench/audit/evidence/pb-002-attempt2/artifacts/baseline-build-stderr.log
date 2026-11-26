@@ -1,0 +1,116 @@
+In file included from /usr/include/string.h:548,
+                 from /usr/include/c++/13/cstring:42,
+                 from /tmp/audit-bundles/pb-002-attempt2/workspace/source/tests/basictests.cpp:4:
+In function ‘void* memset(void*, int, size_t)’,
+    inlined from ‘char* simdjson::internal::allocate_padded_buffer(size_t)’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson/inline/padded_string.h:29:9,
+    inlined from ‘simdjson::padded_string::padded_string(const char*, size_t)’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson/inline/padded_string.h:44:69,
+    inlined from ‘simdjson::padded_string operator""_padded(const char*, size_t)’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson/padded_string.h:127:42,
+    inlined from ‘bool document_tests::bad_example()’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/tests/basictests.cpp:203:39:
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:59:33: warning: ‘void* __builtin_memset(void*, int, long unsigned int)’ offset [0, 31] is out of the bounds [0, 0] [-Warray-bounds=]
+   59 |   return __builtin___memset_chk (__dest, __ch, __len,
+      |          ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~
+   60 |                                  __glibc_objsize0 (__dest));
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~
+In function ‘void* memset(void*, int, size_t)’,
+    inlined from ‘char* simdjson::internal::allocate_padded_buffer(size_t)’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson/inline/padded_string.h:29:9,
+    inlined from ‘simdjson::padded_string::padded_string(const char*, size_t)’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson/inline/padded_string.h:44:69,
+    inlined from ‘simdjson::padded_string operator""_padded(const char*, size_t)’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson/padded_string.h:127:42,
+    inlined from ‘bool document_tests::count_array_example()’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/tests/basictests.cpp:214:41:
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:59:33: warning: ‘void* __builtin_memset(void*, int, long unsigned int)’ offset [0, 31] is out of the bounds [0, 0] [-Warray-bounds=]
+   59 |   return __builtin___memset_chk (__dest, __ch, __len,
+      |          ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~
+   60 |                                  __glibc_objsize0 (__dest));
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~
+In function ‘void* memset(void*, int, size_t)’,
+    inlined from ‘char* simdjson::internal::allocate_padded_buffer(size_t)’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson/inline/padded_string.h:29:9,
+    inlined from ‘simdjson::padded_string::padded_string(const char*, size_t)’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson/inline/padded_string.h:44:69,
+    inlined from ‘simdjson::padded_string operator""_padded(const char*, size_t)’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson/padded_string.h:127:42,
+    inlined from ‘bool document_tests::count_object_example()’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/tests/basictests.cpp:229:41:
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:59:33: warning: ‘void* __builtin_memset(void*, int, long unsigned int)’ offset [0, 31] is out of the bounds [0, 0] [-Warray-bounds=]
+   59 |   return __builtin___memset_chk (__dest, __ch, __len,
+      |          ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~
+   60 |                                  __glibc_objsize0 (__dest));
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~
+In function ‘void* memset(void*, int, size_t)’,
+    inlined from ‘char* simdjson::internal::allocate_padded_buffer(size_t)’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson/inline/padded_string.h:29:9,
+    inlined from ‘simdjson::padded_string::padded_string(const char*, size_t)’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson/inline/padded_string.h:44:69,
+    inlined from ‘simdjson::padded_string operator""_padded(const char*, size_t)’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson/padded_string.h:127:42,
+    inlined from ‘bool document_stream_tests::json_issue467()’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/tests/basictests.cpp:386:27:
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:59:33: warning: ‘void* __builtin_memset(void*, int, long unsigned int)’ offset [0, 31] is out of the bounds [0, 0] [-Warray-bounds=]
+   59 |   return __builtin___memset_chk (__dest, __ch, __len,
+      |          ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~
+   60 |                                  __glibc_objsize0 (__dest));
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~
+In function ‘void* memset(void*, int, size_t)’,
+    inlined from ‘char* simdjson::internal::allocate_padded_buffer(size_t)’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson/inline/padded_string.h:29:9,
+    inlined from ‘simdjson::padded_string::padded_string(const char*, size_t)’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson/inline/padded_string.h:44:69,
+    inlined from ‘simdjson::padded_string operator""_padded(const char*, size_t)’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson/padded_string.h:127:42,
+    inlined from ‘bool document_stream_tests::json_issue467()’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/tests/basictests.cpp:387:25:
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:59:33: warning: ‘void* __builtin_memset(void*, int, long unsigned int)’ offset [0, 31] is out of the bounds [0, 0] [-Warray-bounds=]
+   59 |   return __builtin___memset_chk (__dest, __ch, __len,
+      |          ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~
+   60 |                                  __glibc_objsize0 (__dest));
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~
+In function ‘void* memset(void*, int, size_t)’,
+    inlined from ‘char* simdjson::internal::allocate_padded_buffer(size_t)’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson/inline/padded_string.h:29:9,
+    inlined from ‘simdjson::padded_string::padded_string(const char*, size_t)’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson/inline/padded_string.h:44:69,
+    inlined from ‘simdjson::padded_string operator""_padded(const char*, size_t)’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson/padded_string.h:127:42,
+    inlined from ‘bool dom_api_tests::ParsedJson_Iterator_test()’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/tests/basictests.cpp:642:36:
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:59:33: warning: ‘void* __builtin_memset(void*, int, long unsigned int)’ offset [0, 31] is out of the bounds [0, 0] [-Warray-bounds=]
+   59 |   return __builtin___memset_chk (__dest, __ch, __len,
+      |          ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~
+   60 |                                  __glibc_objsize0 (__dest));
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /usr/include/string.h:548,
+                 from /usr/include/c++/13/cstring:42,
+                 from /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson/padded_string.h:7,
+                 from /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson.h:15,
+                 from /tmp/audit-bundles/pb-002-attempt2/workspace/source/tests/pointercheck.cpp:3:
+In function ‘void* memset(void*, int, size_t)’,
+    inlined from ‘char* simdjson::internal::allocate_padded_buffer(size_t)’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson/inline/padded_string.h:29:9,
+    inlined from ‘simdjson::padded_string::padded_string(const char*, size_t)’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson/inline/padded_string.h:44:69,
+    inlined from ‘simdjson::padded_string operator""_padded(const char*, size_t)’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson/padded_string.h:127:42,
+    inlined from ‘void __static_initialization_and_destruction_0()’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/tests/pointercheck.cpp:17:33,
+    inlined from ‘(static initializers for /tmp/audit-bundles/pb-002-attempt2/workspace/source/tests/pointercheck.cpp)’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/tests/pointercheck.cpp:88:1:
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:59:33: warning: ‘void* __builtin_memset(void*, int, long unsigned int)’ offset [0, 31] is out of the bounds [0, 0] [-Warray-bounds=]
+   59 |   return __builtin___memset_chk (__dest, __ch, __len,
+      |          ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~
+   60 |                                  __glibc_objsize0 (__dest));
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /usr/include/string.h:548,
+                 from /usr/include/c++/13/cstring:42,
+                 from /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson/padded_string.h:7,
+                 from /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson.h:15,
+                 from /tmp/audit-bundles/pb-002-attempt2/workspace/source/tests/extracting_values_example.cpp:2:
+In function ‘void* memset(void*, int, size_t)’,
+    inlined from ‘char* simdjson::internal::allocate_padded_buffer(size_t)’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson/inline/padded_string.h:29:9,
+    inlined from ‘simdjson::padded_string::padded_string(const char*, size_t)’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson/inline/padded_string.h:44:69,
+    inlined from ‘simdjson::padded_string operator""_padded(const char*, size_t)’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson/padded_string.h:127:42,
+    inlined from ‘int main()’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/tests/extracting_values_example.cpp:7:42:
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:59:33: warning: ‘void* __builtin_memset(void*, int, long unsigned int)’ offset [0, 31] is out of the bounds [0, 0] [-Warray-bounds=]
+   59 |   return __builtin___memset_chk (__dest, __ch, __len,
+      |          ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~
+   60 |                                  __glibc_objsize0 (__dest));
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /tmp/audit-bundles/pb-002-attempt2/workspace/source/dependencies/fastjson/src/fastjson_dom.cpp:29,
+                 from /tmp/audit-bundles/pb-002-attempt2/workspace/source/tests/allparserscheckfile.cpp:10:
+/tmp/audit-bundles/pb-002-attempt2/workspace/source/dependencies/fastjson/include/fastjson/dom.h: In static member function ‘static fastjson::dom::Value fastjson::dom::Value::as_value(fastjson::Token*, fastjson::dom::Chunk*)’:
+/tmp/audit-bundles/pb-002-attempt2/workspace/source/dependencies/fastjson/include/fastjson/dom.h:216:9: warning: no return statement in function returning non-void [-Wreturn-type]
+  216 |         }
+      |         ^
+In function ‘void* memset(void*, int, size_t)’,
+    inlined from ‘char* simdjson::internal::allocate_padded_buffer(size_t)’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson/inline/padded_string.h:29:9,
+    inlined from ‘simdjson::padded_string::padded_string(const char*, size_t)’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson/inline/padded_string.h:44:69,
+    inlined from ‘simdjson::padded_string operator""_padded(const char*, size_t)’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/include/simdjson/padded_string.h:127:42,
+    inlined from ‘bool document_tests::stable_test()’ at /tmp/audit-bundles/pb-002-attempt2/workspace/source/tests/basictests.cpp:258:9:
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:59:33: warning: ‘void* __builtin_memset(void*, int, long unsigned int)’ offset [0, 31] is out of the bounds [0, 0] [-Warray-bounds=]
+   59 |   return __builtin___memset_chk (__dest, __ch, __len,
+      |          ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~
+   60 |                                  __glibc_objsize0 (__dest));
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /tmp/audit-bundles/pb-002-attempt2/workspace/source/dependencies/fastjson/src/fastjson_dom.cpp:29,
+                 from /tmp/audit-bundles/pb-002-attempt2/workspace/source/benchmark/parsingcompetition.cpp:32:
+/tmp/audit-bundles/pb-002-attempt2/workspace/source/dependencies/fastjson/include/fastjson/dom.h: In static member function ‘static fastjson::dom::Value fastjson::dom::Value::as_value(fastjson::Token*, fastjson::dom::Chunk*)’:
+/tmp/audit-bundles/pb-002-attempt2/workspace/source/dependencies/fastjson/include/fastjson/dom.h:216:9: warning: no return statement in function returning non-void [-Wreturn-type]
+  216 |         }
+      |         ^

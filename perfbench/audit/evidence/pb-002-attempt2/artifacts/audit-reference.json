@@ -1,0 +1,9 @@
+{
+  "baseline_commit": "6d7c77ddc10c57a6fa13828244415c9c666bf0b5",
+  "blinded": false,
+  "candidate_commit": "326c175dcb07f1bc0c2adc55d8efe19fed8f9ea6",
+  "case_id": "pb-002",
+  "kind": "referee_audit",
+  "reference_url": "https://github.com/simdjson/simdjson/pull/719",
+  "title": "Massive performance boost for get<double>."
+}

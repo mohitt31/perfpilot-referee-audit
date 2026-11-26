@@ -1,0 +1,723 @@
+{
+  "benchmark": "spdlog_stdout_sink_info",
+  "candidate_id": "candidate-001",
+  "confidence_interval_fraction": [
+    0.023188932825042363,
+    0.029594064296300317
+  ],
+  "confidence_interval_method": "BCa",
+  "confidence_level": 0.99,
+  "hypothesis_test": "one-sided paired sign permutation on mean log improvement",
+  "kind": "randomized_paired_a_b",
+  "lower_is_better": true,
+  "observed_median_speedup_fraction": 0.025853859208023827,
+  "pair_count": 50,
+  "pairs": [
+    {
+      "baseline": 1733.63762,
+      "candidate": 1681.263,
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-001-baseline.stdout",
+        "candidate": "candidate-001.pair-001-candidate.stdout"
+      },
+      "pair": 1
+    },
+    {
+      "baseline": 1741.2346,
+      "candidate": 1692.49372,
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-002-baseline.stdout",
+        "candidate": "candidate-001.pair-002-candidate.stdout"
+      },
+      "pair": 2
+    },
+    {
+      "baseline": 1734.03518,
+      "candidate": 1689.59834,
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-003-baseline.stdout",
+        "candidate": "candidate-001.pair-003-candidate.stdout"
+      },
+      "pair": 3
+    },
+    {
+      "baseline": 1749.18342,
+      "candidate": 1696.7679,
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-004-baseline.stdout",
+        "candidate": "candidate-001.pair-004-candidate.stdout"
+      },
+      "pair": 4
+    },
+    {
+      "baseline": 1730.96966,
+      "candidate": 1689.19518,
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-005-baseline.stdout",
+        "candidate": "candidate-001.pair-005-candidate.stdout"
+      },
+      "pair": 5
+    },
+    {
+      "baseline": 1733.28796,
+      "candidate": 1692.70172,
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-006-baseline.stdout",
+        "candidate": "candidate-001.pair-006-candidate.stdout"
+      },
+      "pair": 6
+    },
+    {
+      "baseline": 1735.75498,
+      "candidate": 1686.01186,
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-007-baseline.stdout",
+        "candidate": "candidate-001.pair-007-candidate.stdout"
+      },
+      "pair": 7
+    },
+    {
+      "baseline": 1735.96638,
+      "candidate": 1681.9587,
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-008-baseline.stdout",
+        "candidate": "candidate-001.pair-008-candidate.stdout"
+      },
+      "pair": 8
+    },
+    {
+      "baseline": 1745.22644,
+      "candidate": 1688.43658,
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-009-baseline.stdout",
+        "candidate": "candidate-001.pair-009-candidate.stdout"
+      },
+      "pair": 9
+    },
+    {
+      "baseline": 1714.88426,
+      "candidate": 1689.28114,
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-010-baseline.stdout",
+        "candidate": "candidate-001.pair-010-candidate.stdout"
+      },
+      "pair": 10
+    },
+    {
+      "baseline": 1708.7747,
+      "candidate": 1688.39008,
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-011-baseline.stdout",
+        "candidate": "candidate-001.pair-011-candidate.stdout"
+      },
+      "pair": 11
+    },
+    {
+      "baseline": 1726.548,
+      "candidate": 1694.32034,
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-012-baseline.stdout",
+        "candidate": "candidate-001.pair-012-candidate.stdout"
+      },
+      "pair": 12
+    },
+    {
+      "baseline": 1728.69162,
+      "candidate": 1701.48028,
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-013-baseline.stdout",
+        "candidate": "candidate-001.pair-013-candidate.stdout"
+      },
+      "pair": 13
+    },
+    {
+      "baseline": 1740.6906,
+      "candidate": 1699.46152,
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-014-baseline.stdout",
+        "candidate": "candidate-001.pair-014-candidate.stdout"
+      },
+      "pair": 14
+    },
+    {
+      "baseline": 1741.69244,
+      "candidate": 1688.35682,
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-015-baseline.stdout",
+        "candidate": "candidate-001.pair-015-candidate.stdout"
+      },
+      "pair": 15
+    },
+    {
+      "baseline": 1728.61728,
+      "candidate": 1698.48148,
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-016-baseline.stdout",
+        "candidate": "candidate-001.pair-016-candidate.stdout"
+      },
+      "pair": 16
+    },
+    {
+      "baseline": 1740.2201,
+      "candidate": 1714.0301,
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-017-baseline.stdout",
+        "candidate": "candidate-001.pair-017-candidate.stdout"
+      },
+      "pair": 17
+    },
+    {
+      "baseline": 1751.4901,
+      "candidate": 1684.60244,
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-018-baseline.stdout",
+        "candidate": "candidate-001.pair-018-candidate.stdout"
+      },
+      "pair": 18
+    },
+    {
+      "baseline": 1729.62896,
+      "candidate": 1695.24166,
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-019-baseline.stdout",
+        "candidate": "candidate-001.pair-019-candidate.stdout"
+      },
+      "pair": 19
+    },
+    {
+      "baseline": 1742.4182,
+      "candidate": 1689.83098,
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-020-baseline.stdout",
+        "candidate": "candidate-001.pair-020-candidate.stdout"
+      },
+      "pair": 20
+    },
+    {
+      "baseline": 1758.59556,
+      "candidate": 1690.0041,
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-021-baseline.stdout",
+        "candidate": "candidate-001.pair-021-candidate.stdout"
+      },
+      "pair": 21
+    },
+    {
+      "baseline": 1731.1614,
+      "candidate": 1695.47208,
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-022-baseline.stdout",
+        "candidate": "candidate-001.pair-022-candidate.stdout"
+      },
+      "pair": 22
+    },
+    {
+      "baseline": 1744.70264,
+      "candidate": 1688.41292,
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-023-baseline.stdout",
+        "candidate": "candidate-001.pair-023-candidate.stdout"
+      },
+      "pair": 23
+    },
+    {
+      "baseline": 1741.3989,
+      "candidate": 1695.02304,
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-024-baseline.stdout",
+        "candidate": "candidate-001.pair-024-candidate.stdout"
+      },
+      "pair": 24
+    },
+    {
+      "baseline": 1737.2662,
+      "candidate": 1696.61502,
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-025-baseline.stdout",
+        "candidate": "candidate-001.pair-025-candidate.stdout"
+      },
+      "pair": 25
+    },
+    {
+      "baseline": 1734.01574,
+      "candidate": 1692.67708,
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-026-baseline.stdout",
+        "candidate": "candidate-001.pair-026-candidate.stdout"
+      },
+      "pair": 26
+    },
+    {
+      "baseline": 1741.03902,
+      "candidate": 1746.48338,
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-027-baseline.stdout",
+        "candidate": "candidate-001.pair-027-candidate.stdout"
+      },
+      "pair": 27
+    },
+    {
+      "baseline": 1734.93142,
+      "candidate": 1691.82468,
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-028-baseline.stdout",
+        "candidate": "candidate-001.pair-028-candidate.stdout"
+      },
+      "pair": 28
+    },
+    {
+      "baseline": 1743.19024,
+      "candidate": 1690.5976,
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-029-baseline.stdout",
+        "candidate": "candidate-001.pair-029-candidate.stdout"
+      },
+      "pair": 29
+    },
+    {
+      "baseline": 1759.7501,
+      "candidate": 1694.9511,
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-030-baseline.stdout",
+        "candidate": "candidate-001.pair-030-candidate.stdout"
+      },
+      "pair": 30
+    },
+    {
+      "baseline": 1738.51954,
+      "candidate": 1717.81052,
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-031-baseline.stdout",
+        "candidate": "candidate-001.pair-031-candidate.stdout"
+      },
+      "pair": 31
+    },
+    {
+      "baseline": 1741.44318,
+      "candidate": 1696.33068,
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-032-baseline.stdout",
+        "candidate": "candidate-001.pair-032-candidate.stdout"
+      },
+      "pair": 32
+    },
+    {
+      "baseline": 1738.79184,
+      "candidate": 1679.1801,
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-033-baseline.stdout",
+        "candidate": "candidate-001.pair-033-candidate.stdout"
+      },
+      "pair": 33
+    },
+    {
+      "baseline": 1739.7963,
+      "candidate": 1694.90524,
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-034-baseline.stdout",
+        "candidate": "candidate-001.pair-034-candidate.stdout"
+      },
+      "pair": 34
+    },
+    {
+      "baseline": 1734.3798,
+      "candidate": 1681.98114,
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-035-baseline.stdout",
+        "candidate": "candidate-001.pair-035-candidate.stdout"
+      },
+      "pair": 35
+    },
+    {
+      "baseline": 1753.0893,
+      "candidate": 1698.09658,
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-036-baseline.stdout",
+        "candidate": "candidate-001.pair-036-candidate.stdout"
+      },
+      "pair": 36
+    },
+    {
+      "baseline": 1762.24456,
+      "candidate": 1683.53904,
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-037-baseline.stdout",
+        "candidate": "candidate-001.pair-037-candidate.stdout"
+      },
+      "pair": 37
+    },
+    {
+      "baseline": 1731.69842,
+      "candidate": 1691.90684,
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-038-baseline.stdout",
+        "candidate": "candidate-001.pair-038-candidate.stdout"
+      },
+      "pair": 38
+    },
+    {
+      "baseline": 1744.66398,
+      "candidate": 1697.4075,
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-039-baseline.stdout",
+        "candidate": "candidate-001.pair-039-candidate.stdout"
+      },
+      "pair": 39
+    },
+    {
+      "baseline": 1727.58834,
+      "candidate": 1679.55602,
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-040-baseline.stdout",
+        "candidate": "candidate-001.pair-040-candidate.stdout"
+      },
+      "pair": 40
+    },
+    {
+      "baseline": 1737.19848,
+      "candidate": 1708.84942,
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-041-baseline.stdout",
+        "candidate": "candidate-001.pair-041-candidate.stdout"
+      },
+      "pair": 41
+    },
+    {
+      "baseline": 1731.84288,
+      "candidate": 1682.09596,
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-042-baseline.stdout",
+        "candidate": "candidate-001.pair-042-candidate.stdout"
+      },
+      "pair": 42
+    },
+    {
+      "baseline": 1743.90376,
+      "candidate": 1692.29456,
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-043-baseline.stdout",
+        "candidate": "candidate-001.pair-043-candidate.stdout"
+      },
+      "pair": 43
+    },
+    {
+      "baseline": 1731.87194,
+      "candidate": 1699.04256,
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-044-baseline.stdout",
+        "candidate": "candidate-001.pair-044-candidate.stdout"
+      },
+      "pair": 44
+    },
+    {
+      "baseline": 1751.14626,
+      "candidate": 1696.90716,
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-045-baseline.stdout",
+        "candidate": "candidate-001.pair-045-candidate.stdout"
+      },
+      "pair": 45
+    },
+    {
+      "baseline": 1731.35558,
+      "candidate": 1692.2653,
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-046-baseline.stdout",
+        "candidate": "candidate-001.pair-046-candidate.stdout"
+      },
+      "pair": 46
+    },
+    {
+      "baseline": 1734.88114,
+      "candidate": 1702.67432,
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-047-baseline.stdout",
+        "candidate": "candidate-001.pair-047-candidate.stdout"
+      },
+      "pair": 47
+    },
+    {
+      "baseline": 1734.50324,
+      "candidate": 1692.49974,
+      "order": [
+        "baseline",
+        "candidate"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-048-baseline.stdout",
+        "candidate": "candidate-001.pair-048-candidate.stdout"
+      },
+      "pair": 48
+    },
+    {
+      "baseline": 1741.05666,
+      "candidate": 1689.58212,
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-049-baseline.stdout",
+        "candidate": "candidate-001.pair-049-candidate.stdout"
+      },
+      "pair": 49
+    },
+    {
+      "baseline": 1724.07802,
+      "candidate": 1696.10246,
+      "order": [
+        "candidate",
+        "baseline"
+      ],
+      "output_artifacts": {
+        "baseline": "candidate-001.pair-050-baseline.stdout",
+        "candidate": "candidate-001.pair-050-candidate.stdout"
+      },
+      "pair": 50
+    }
+  ],
+  "raw_p_value": 9.99990000099999e-06,
+  "relative_improvements": [
+    0.030210823413026795,
+    0.02799213845164808,
+    0.02562626209232968,
+    0.029965708227442503,
+    0.0241335714688379,
+    0.02341575141386206,
+    0.028657915761820175,
+    0.031111017253686767,
+    0.03254010980947542,
+    0.014929940519717633,
+    0.011929378401962553,
+    0.018665950787351417,
+    0.015741003013597106,
+    0.023685472880705993,
+    0.03062286932818062,
+    0.01743347145066143,
+    0.015049820422140885,
+    0.03818900260983496,
+    0.01988131604826974,
+    0.030180596139319546,
+    0.03900354439652962,
+    0.020615824728994047,
+    0.032263217071764154,
+    0.02663138239032991,
+    0.02339951125509727,
+    0.02383984126926098,
+    -0.003127075233500488,
+    0.02484636539696765,
+    0.03017033872332824,
+    0.03682284206149497,
+    0.011911870717311587,
+    0.02590523797623989,
+    0.034283425208620745,
+    0.025802480439807766,
+    0.03021175638692277,
+    0.03136903522256407,
+    0.044662087082850736,
+    0.02297835439498746,
+    0.027086293143966902,
+    0.02780310499201449,
+    0.016318837672480584,
+    0.028724845986028376,
+    0.029594064296300317,
+    0.018956008952948276,
+    0.030973483619809124,
+    0.02257784619841055,
+    0.018564280432491115,
+    0.024216443666026263,
+    0.029565114784949005,
+    0.016226388641042973
+  ],
+  "seed": 20261001,
+  "unit": "nanoseconds",
+  "warmup_iterations_per_revision": 5
+}

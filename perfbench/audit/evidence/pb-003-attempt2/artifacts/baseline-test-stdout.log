@@ -1,0 +1,62 @@
+Internal ctest changing into directory: /tmp/audit-bundles/pb-003-attempt2/workspace/source/build
+Test project /tmp/audit-bundles/pb-003-attempt2/workspace/source/build
+      Start  1: numberparsingcheck
+ 1/26 Test  #1: numberparsingcheck ...................................   Passed    0.06 sec
+      Start  2: stringparsingcheck
+ 2/26 Test  #2: stringparsingcheck ...................................   Passed    0.03 sec
+      Start  3: basictests
+ 3/26 Test  #3: basictests ...........................................   Passed    8.35 sec
+      Start  4: errortests
+ 4/26 Test  #4: errortests ...........................................   Passed    0.00 sec
+      Start  5: integer_tests
+ 5/26 Test  #5: integer_tests ........................................   Passed    0.00 sec
+      Start  6: jsoncheck
+ 6/26 Test  #6: jsoncheck ............................................   Passed    0.00 sec
+      Start  7: parse_many_test
+ 7/26 Test  #7: parse_many_test ......................................   Passed    0.00 sec
+      Start  8: pointercheck
+ 8/26 Test  #8: pointercheck .........................................   Passed    0.00 sec
+      Start  9: extracting_values_example
+ 9/26 Test  #9: extracting_values_example ............................   Passed    0.00 sec
+      Start 10: testjson2json
+10/26 Test #10: testjson2json ........................................   Passed    1.37 sec
+      Start 11: issue150
+11/26 Test #11: issue150 .............................................   Passed    2.81 sec
+      Start 12: readme_examples
+12/26 Test #12: readme_examples ......................................   Passed    1.69 sec
+      Start 13: readme_examples_noexceptions
+13/26 Test #13: readme_examples_noexceptions .........................   Passed    1.40 sec
+      Start 14: readme_examples_will_fail_with_exceptions_off
+14/26 Test #14: readme_examples_will_fail_with_exceptions_off ........   Passed    0.77 sec
+      Start 15: example_compiletest_should_compile
+15/26 Test #15: example_compiletest_should_compile ...................   Passed    0.29 sec
+      Start 16: example_compiletest_should_not_compile
+16/26 Test #16: example_compiletest_should_not_compile ...............   Passed    0.20 sec
+      Start 17: dangling_parser_load_should_compile
+17/26 Test #17: dangling_parser_load_should_compile ..................   Passed    1.10 sec
+      Start 18: dangling_parser_load_should_not_compile
+18/26 Test #18: dangling_parser_load_should_not_compile ..............   Passed    0.74 sec
+      Start 19: dangling_parser_parse_uint8_should_compile
+19/26 Test #19: dangling_parser_parse_uint8_should_compile ...........   Passed    1.06 sec
+      Start 20: dangling_parser_parse_uint8_should_not_compile
+20/26 Test #20: dangling_parser_parse_uint8_should_not_compile .......   Passed    0.78 sec
+      Start 21: dangling_parser_parse_uchar_should_compile
+21/26 Test #21: dangling_parser_parse_uchar_should_compile ...........   Passed    1.14 sec
+      Start 22: dangling_parser_parse_uchar_should_not_compile
+22/26 Test #22: dangling_parser_parse_uchar_should_not_compile .......   Passed    0.76 sec
+      Start 23: dangling_parser_parse_stdstring_should_compile
+23/26 Test #23: dangling_parser_parse_stdstring_should_compile .......   Passed    1.11 sec
+      Start 24: dangling_parser_parse_stdstring_should_not_compile
+24/26 Test #24: dangling_parser_parse_stdstring_should_not_compile ...   Passed    0.77 sec
+      Start 25: dangling_parser_parse_padstring_should_compile
+25/26 Test #25: dangling_parser_parse_padstring_should_compile .......   Passed    1.10 sec
+      Start 26: dangling_parser_parse_padstring_should_not_compile
+26/26 Test #26: dangling_parser_parse_padstring_should_not_compile ...   Passed    0.76 sec
+
+100% tests passed, 0 tests failed out of 26
+
+Label Time Summary:
+quicktests    =  12.23 sec*proc (9 tests)
+slowtests     =   4.18 sec*proc (2 tests)
+
+Total Test time (real) =  26.33 sec

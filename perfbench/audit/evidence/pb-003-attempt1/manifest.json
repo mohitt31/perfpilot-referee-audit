@@ -1,0 +1,255 @@
+{
+  "artifacts": [
+    {
+      "artifact_id": "source-clone.stdout",
+      "description": "Standard output for Clone repository without checking out a moving branch",
+      "media_type": "text/plain",
+      "path": "artifacts/source-clone-stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "source-clone.stderr",
+      "description": "Standard error for Clone repository without checking out a moving branch",
+      "media_type": "text/plain",
+      "path": "artifacts/source-clone-stderr.log",
+      "sha256": "3c2dd9f3b65192418064d5bd30942df68edc7d48d014f227e269a08ab26d6f5f",
+      "size_bytes": 25
+    },
+    {
+      "artifact_id": "source-checkout.stdout",
+      "description": "Standard output for Check out the exact requested commit in detached mode",
+      "media_type": "text/plain",
+      "path": "artifacts/source-checkout-stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "source-checkout.stderr",
+      "description": "Standard error for Check out the exact requested commit in detached mode",
+      "media_type": "text/plain",
+      "path": "artifacts/source-checkout-stderr.log",
+      "sha256": "cdd95141512ba4772dac6e5ba28d4fd86aa7183f45de0ec023f429c30d3fdf3f",
+      "size_bytes": 75
+    },
+    {
+      "artifact_id": "source-identity.stdout",
+      "description": "Standard output for Verify checked-out commit identity",
+      "media_type": "text/plain",
+      "path": "artifacts/source-identity-stdout.log",
+      "sha256": "899d9dcea485b94698fe3eac7d753e846f3fe5f272bd8052af38d1308d5b8032",
+      "size_bytes": 41
+    },
+    {
+      "artifact_id": "source-identity.stderr",
+      "description": "Standard error for Verify checked-out commit identity",
+      "media_type": "text/plain",
+      "path": "artifacts/source-identity-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "source-cleanliness.stdout",
+      "description": "Standard output for Verify the pinned source starts without tracked or untracked changes",
+      "media_type": "text/plain",
+      "path": "artifacts/source-cleanliness-stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "source-cleanliness.stderr",
+      "description": "Standard error for Verify the pinned source starts without tracked or untracked changes",
+      "media_type": "text/plain",
+      "path": "artifacts/source-cleanliness-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "artifact_id": "baseline-configure.stdout",
+      "description": "Standard output for Configure the baseline build",
+      "media_type": "text/plain",
+      "path": "artifacts/baseline-configure-stdout.log",
+      "sha256": "1c7ffb7fe0a869ce3f64080af9dc6bc2b044f869ef50c0c5faa1712dcb83aa9e",
+      "size_bytes": 2841
+    },
+    {
+      "artifact_id": "baseline-configure.stderr",
+      "description": "Standard error for Configure the baseline build",
+      "media_type": "text/plain",
+      "path": "artifacts/baseline-configure-stderr.log",
+      "sha256": "3aa09eba2e475ee0d2138d1fb640c6144e0fbe9cd98888e2c3556a80fa6bc318",
+      "size_bytes": 2125
+    },
+    {
+      "artifact_id": "baseline-build.stdout",
+      "description": "Standard output for Build the baseline from the clean configuration",
+      "media_type": "text/plain",
+      "path": "artifacts/baseline-build-stdout.log",
+      "sha256": "a2f7f7388787adc8fb93f88d6881cbc370292081437969c51517508383fcfb2d",
+      "size_bytes": 5440
+    },
+    {
+      "artifact_id": "baseline-build.stderr",
+      "description": "Standard error for Build the baseline from the clean configuration",
+      "media_type": "text/plain",
+      "path": "artifacts/baseline-build-stderr.log",
+      "sha256": "56616809ac1357dee49a4d0f13529e2a14c60a38ceac5633954d5c916811e25a",
+      "size_bytes": 16332
+    }
+  ],
+  "benchmark": null,
+  "benchmark_run": null,
+  "calibration": null,
+  "candidates": [],
+  "claims": [],
+  "commands": [
+    {
+      "argv": [
+        "git",
+        "clone",
+        "--no-checkout",
+        "https://github.com/simdjson/simdjson",
+        "source"
+      ],
+      "command_id": "source-clone",
+      "duration_seconds": 14.224682405999829,
+      "exit_code": 0,
+      "purpose": "Clone repository without checking out a moving branch",
+      "started_at": "2026-11-26T15:45:37.501024Z",
+      "stderr_artifact_id": "source-clone.stderr",
+      "stdout_artifact_id": "source-clone.stdout",
+      "timed_out": false,
+      "working_directory": "."
+    },
+    {
+      "argv": [
+        "git",
+        "checkout",
+        "--detach",
+        "326c175dcb07f1bc0c2adc55d8efe19fed8f9ea6"
+      ],
+      "command_id": "source-checkout",
+      "duration_seconds": 0.1655491759997858,
+      "exit_code": 0,
+      "purpose": "Check out the exact requested commit in detached mode",
+      "started_at": "2026-11-26T15:45:51.726452Z",
+      "stderr_artifact_id": "source-checkout.stderr",
+      "stdout_artifact_id": "source-checkout.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "command_id": "source-identity",
+      "duration_seconds": 0.002574598999672162,
+      "exit_code": 0,
+      "purpose": "Verify checked-out commit identity",
+      "started_at": "2026-11-26T15:45:51.892536Z",
+      "stderr_artifact_id": "source-identity.stderr",
+      "stdout_artifact_id": "source-identity.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "git",
+        "status",
+        "--porcelain",
+        "--untracked-files=all"
+      ],
+      "command_id": "source-cleanliness",
+      "duration_seconds": 0.10120869100001073,
+      "exit_code": 0,
+      "purpose": "Verify the pinned source starts without tracked or untracked changes",
+      "started_at": "2026-11-26T15:45:51.895520Z",
+      "stderr_artifact_id": "source-cleanliness.stderr",
+      "stdout_artifact_id": "source-cleanliness.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "cmake",
+        "-S",
+        ".",
+        "-B",
+        "build",
+        "-DCMAKE_BUILD_TYPE=Release"
+      ],
+      "command_id": "baseline-configure",
+      "duration_seconds": 47.50102713399974,
+      "exit_code": 0,
+      "purpose": "Configure the baseline build",
+      "started_at": "2026-11-26T15:45:51.997259Z",
+      "stderr_artifact_id": "baseline-configure.stderr",
+      "stdout_artifact_id": "baseline-configure.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    },
+    {
+      "argv": [
+        "bash",
+        "-c",
+        "cmake --build build --parallel 4 && mkdir -p pp-audit && g++ -O3 -DNDEBUG -std=c++17 -I include -I src -I /workspaces/perfpilot/perfbench/audit/harness /workspaces/perfpilot/perfbench/audit/harness/pb-003-simdjson-type.cpp src/simdjson.cpp -pthread -o pp-audit/pp_bench"
+      ],
+      "command_id": "baseline-build",
+      "duration_seconds": 39.40945409100004,
+      "exit_code": 2,
+      "purpose": "Build the baseline from the clean configuration",
+      "started_at": "2026-11-26T15:46:39.498838Z",
+      "stderr_artifact_id": "baseline-build.stderr",
+      "stdout_artifact_id": "baseline-build.stdout",
+      "timed_out": false,
+      "working_directory": "source"
+    }
+  ],
+  "created_at": "2026-11-26T15:47:18.908836Z",
+  "environment": {
+    "machine": {
+      "architecture": "x86_64",
+      "cpu_affinity": [],
+      "cpu_governor": null,
+      "cpu_model": "x86_64",
+      "kernel": "6.8.0-1070-azure",
+      "logical_cpu_count": 4,
+      "memory_bytes": 16770469888,
+      "os": "Linux"
+    },
+    "toolchain": {
+      "build_type": "Release",
+      "cmake_version": "cmake version 3.28.3",
+      "compile_flags": [],
+      "compiler_id": "c++",
+      "compiler_path": "/usr/bin/c++",
+      "compiler_version": "c++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+      "linker_flags": []
+    }
+  },
+  "limitations": [
+    "Only the explicitly configured build and test commands were executed.",
+    "Passing tests establish only the behavior exercised by those tests.",
+    "Local development execution is not sandboxed: repository code can access the host filesystem and network, and configured resource limits are not enforced."
+  ],
+  "profile": null,
+  "repository": {
+    "commit": "326c175dcb07f1bc0c2adc55d8efe19fed8f9ea6",
+    "dirty": false,
+    "url": "https://github.com/simdjson/simdjson"
+  },
+  "run_id": "20261126T154537Z-03318629",
+  "sandbox": {
+    "environment_sanitized": true,
+    "host_filesystem_accessible": true,
+    "isolation": "none",
+    "kind": "local",
+    "network_accessible": true,
+    "resource_limits_enforced": false,
+    "warning": "Local development execution is not sandboxed: repository code can access the host filesystem and network, and configured resource limits are not enforced."
+  },
+  "schema_version": "1.0.0",
+  "status": "failed"
+}

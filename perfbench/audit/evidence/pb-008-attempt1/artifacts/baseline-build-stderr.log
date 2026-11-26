@@ -1,0 +1,12 @@
+In file included from /usr/include/signal.h:328,
+                 from /tmp/audit-bundles/pb-008-attempt1/workspace/source/test/thirdparty/catch/catch.hpp:6520,
+                 from /tmp/audit-bundles/pb-008-attempt1/workspace/source/test/src/unit.cpp:31:
+/tmp/audit-bundles/pb-008-attempt1/workspace/source/test/thirdparty/catch/catch.hpp:6543:33: error: size of array ‘altStackMem’ is not an integral constant-expression
+ 6543 |         static char altStackMem[SIGSTKSZ];
+      |                                 ^~~~~~~~
+/tmp/audit-bundles/pb-008-attempt1/workspace/source/test/thirdparty/catch/catch.hpp:6594:45: error: size of array ‘altStackMem’ is not an integral constant-expression
+ 6594 |     char FatalConditionHandler::altStackMem[SIGSTKSZ] = {};
+      |                                             ^~~~~~~~
+gmake[2]: *** [test/CMakeFiles/catch_main.dir/build.make:76: test/CMakeFiles/catch_main.dir/src/unit.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:989: test/CMakeFiles/catch_main.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2
