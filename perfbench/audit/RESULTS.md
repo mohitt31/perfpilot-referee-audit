@@ -21,7 +21,8 @@ builds), CMake 3.28.3, Python 3.14.2. **Shared host**; the workload ran in a con
 Linux kernel. There is no cpufreq interface, so the governor and turbo could not be set. Every
 benchmark ran pinned to vCPU 3 (`taskset -c 3`). Cases ran one at a time, with nothing else running.
 Raw capture: [evidence/machine.txt](evidence/machine.txt). (The bundles' own `cpu_model` field reads
-`x86_64`, because PerfPilot's Linux environment probe does not read the model name yet.)
+`x86_64`, because PerfPilot's Linux environment probe did not read the model name at the time.
+Fixed afterwards in perfpilot commit `926467d`; these bundles are left as recorded.)
 
 ## Results
 
@@ -115,3 +116,7 @@ failed it. A replication on a dedicated machine with fixed CPU frequency would s
 valuable next step. It would get a verdict on fmt and test whether the two "did not hold" results
 are machine-specific. If it runs, it gets its own `PREREGISTRATION_v2.md`, and this round stays
 untouched.
+
+A paid, blinded agent run was not done (no API spend in Round 1). It is future work, and it needs
+fresh cases that are not in public history, since every fix audited here is public and likely in
+model training data.
