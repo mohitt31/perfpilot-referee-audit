@@ -34,6 +34,9 @@ pb-003 had already finished. The local commit `4b64a33` is dated 21:11:16 IST, b
 started at 21:11:50 IST (15:41:50 UTC), but local commit dates can be edited. The Gist proves only
 that the pre-registration has not changed since the Gist's own timestamp.
 
+Gist: <https://gist.github.com/mohitt31/dd5c53e8608341bba0ae011e2a2a760c>, created
+2026-11-26T18:44:59Z (00:14:59 IST on 27 Nov), after all Round 1 runs had finished.
+
 ## D4: json build retry with the documented Catch no-signals macro (pb-008)
 
 - **Attempt 1** (26 Nov 2026, about 16:00 UTC): the baseline build failed in the repository's own bundled copy of Catch

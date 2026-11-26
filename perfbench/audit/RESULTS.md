@@ -7,6 +7,8 @@ involved. Run on 26 Nov 2026.
 
 - Rules fixed in advance: [PREREGISTRATION.md](PREREGISTRATION.md), commit `4b64a33`, SHA-256
   `0c86bb8ae562a232566f0f3dfdc650bf11da9a93a67883fb98ba5724ec35a6e1`. That file has not changed since.
+  Hash posted publicly in [this Gist](https://gist.github.com/mohitt31/dd5c53e8608341bba0ae011e2a2a760c)
+  after the runs (see D3).
 - Every departure: [DEVIATIONS.md](DEVIATIONS.md). Evidence: [evidence/](evidence/) holds 12
   bundles, one per attempt, all passing `perfpilot validate-bundle`. Rebuild this table with
   `python perfbench/audit/summarize.py perfbench/audit/evidence`.
