@@ -1,0 +1,125 @@
+[  1%] Building CXX object test/CMakeFiles/catch_main.dir/src/unit.cpp.o
+[  1%] Built target catch_main
+[  2%] Building CXX object test/CMakeFiles/test-allocator.dir/src/unit-allocator.cpp.o
+[  3%] Building CXX object test/CMakeFiles/test-alt-string.dir/src/unit-alt-string.cpp.o
+[  4%] Building CXX object test/CMakeFiles/test-bson.dir/src/unit-bson.cpp.o
+[  6%] Building CXX object test/CMakeFiles/test-algorithms.dir/src/unit-algorithms.cpp.o
+[  7%] Linking CXX executable test-allocator
+[  7%] Built target test-allocator
+[  8%] Building CXX object test/CMakeFiles/test-capacity.dir/src/unit-capacity.cpp.o
+[  9%] Linking CXX executable test-alt-string
+[  9%] Built target test-alt-string
+[ 10%] Building CXX object test/CMakeFiles/test-cbor.dir/src/unit-cbor.cpp.o
+[ 12%] Linking CXX executable test-algorithms
+[ 12%] Built target test-algorithms
+[ 13%] Building CXX object test/CMakeFiles/test-class_const_iterator.dir/src/unit-class_const_iterator.cpp.o
+[ 14%] Linking CXX executable test-capacity
+[ 14%] Built target test-capacity
+[ 15%] Building CXX object test/CMakeFiles/test-class_iterator.dir/src/unit-class_iterator.cpp.o
+[ 16%] Linking CXX executable test-bson
+[ 16%] Built target test-bson
+[ 18%] Building CXX object test/CMakeFiles/test-class_lexer.dir/src/unit-class_lexer.cpp.o
+[ 19%] Linking CXX executable test-class_const_iterator
+[ 19%] Built target test-class_const_iterator
+[ 20%] Building CXX object test/CMakeFiles/test-class_parser.dir/src/unit-class_parser.cpp.o
+[ 21%] Linking CXX executable test-class_lexer
+[ 21%] Built target test-class_lexer
+[ 22%] Building CXX object test/CMakeFiles/test-comparison.dir/src/unit-comparison.cpp.o
+[ 24%] Linking CXX executable test-class_iterator
+[ 24%] Built target test-class_iterator
+[ 25%] Building CXX object test/CMakeFiles/test-concepts.dir/src/unit-concepts.cpp.o
+[ 26%] Linking CXX executable test-concepts
+[ 26%] Built target test-concepts
+[ 27%] Building CXX object test/CMakeFiles/test-constructor1.dir/src/unit-constructor1.cpp.o
+[ 28%] Linking CXX executable test-comparison
+[ 28%] Built target test-comparison
+[ 30%] Building CXX object test/CMakeFiles/test-constructor2.dir/src/unit-constructor2.cpp.o
+[ 31%] Linking CXX executable test-constructor2
+[ 31%] Built target test-constructor2
+[ 32%] Building CXX object test/CMakeFiles/test-convenience.dir/src/unit-convenience.cpp.o
+[ 33%] Linking CXX executable test-convenience
+[ 33%] Built target test-convenience
+[ 34%] Building CXX object test/CMakeFiles/test-conversions.dir/src/unit-conversions.cpp.o
+[ 36%] Linking CXX executable test-cbor
+[ 36%] Built target test-cbor
+[ 37%] Building CXX object test/CMakeFiles/test-deserialization.dir/src/unit-deserialization.cpp.o
+[ 38%] Linking CXX executable test-class_parser
+[ 38%] Built target test-class_parser
+[ 39%] Building CXX object test/CMakeFiles/test-element_access1.dir/src/unit-element_access1.cpp.o
+[ 40%] Linking CXX executable test-constructor1
+[ 40%] Built target test-constructor1
+[ 42%] Building CXX object test/CMakeFiles/test-element_access2.dir/src/unit-element_access2.cpp.o
+[ 43%] Linking CXX executable test-deserialization
+[ 43%] Built target test-deserialization
+[ 44%] Building CXX object test/CMakeFiles/test-inspection.dir/src/unit-inspection.cpp.o
+[ 45%] Linking CXX executable test-conversions
+[ 46%] Linking CXX executable test-element_access1
+[ 46%] Built target test-conversions
+[ 48%] Building CXX object test/CMakeFiles/test-items.dir/src/unit-items.cpp.o
+[ 48%] Built target test-element_access1
+[ 49%] Building CXX object test/CMakeFiles/test-iterators1.dir/src/unit-iterators1.cpp.o
+[ 50%] Linking CXX executable test-inspection
+[ 50%] Built target test-inspection
+[ 51%] Building CXX object test/CMakeFiles/test-iterators2.dir/src/unit-iterators2.cpp.o
+[ 53%] Linking CXX executable test-items
+[ 53%] Built target test-items
+[ 54%] Building CXX object test/CMakeFiles/test-json_patch.dir/src/unit-json_patch.cpp.o
+[ 55%] Linking CXX executable test-element_access2
+[ 55%] Built target test-element_access2
+[ 56%] Building CXX object test/CMakeFiles/test-json_pointer.dir/src/unit-json_pointer.cpp.o
+[ 57%] Linking CXX executable test-iterators1
+[ 57%] Built target test-iterators1
+[ 59%] Building CXX object test/CMakeFiles/test-merge_patch.dir/src/unit-merge_patch.cpp.o
+[ 60%] Linking CXX executable test-iterators2
+[ 60%] Built target test-iterators2
+[ 61%] Building CXX object test/CMakeFiles/test-meta.dir/src/unit-meta.cpp.o
+[ 62%] Linking CXX executable test-json_pointer
+[ 62%] Built target test-json_pointer
+[ 63%] Building CXX object test/CMakeFiles/test-modifiers.dir/src/unit-modifiers.cpp.o
+[ 65%] Linking CXX executable test-merge_patch
+[ 65%] Built target test-merge_patch
+[ 66%] Building CXX object test/CMakeFiles/test-msgpack.dir/src/unit-msgpack.cpp.o
+[ 67%] Linking CXX executable test-meta
+[ 67%] Built target test-meta
+[ 68%] Building CXX object test/CMakeFiles/test-noexcept.dir/src/unit-noexcept.cpp.o
+[ 69%] Linking CXX executable test-noexcept
+[ 69%] Built target test-noexcept
+[ 71%] Building CXX object test/CMakeFiles/test-pointer_access.dir/src/unit-pointer_access.cpp.o
+[ 72%] Linking CXX executable test-pointer_access
+[ 72%] Built target test-pointer_access
+[ 73%] Building CXX object test/CMakeFiles/test-readme.dir/src/unit-readme.cpp.o
+[ 74%] Linking CXX executable test-modifiers
+[ 74%] Built target test-modifiers
+[ 75%] Building CXX object test/CMakeFiles/test-reference_access.dir/src/unit-reference_access.cpp.o
+[ 77%] Linking CXX executable test-json_patch
+[ 77%] Built target test-json_patch
+[ 78%] Building CXX object test/CMakeFiles/test-regression.dir/src/unit-regression.cpp.o
+[ 79%] Linking CXX executable test-msgpack
+[ 79%] Built target test-msgpack
+[ 80%] Building CXX object test/CMakeFiles/test-serialization.dir/src/unit-serialization.cpp.o
+[ 81%] Linking CXX executable test-readme
+[ 81%] Built target test-readme
+[ 83%] Building CXX object test/CMakeFiles/test-testsuites.dir/src/unit-testsuites.cpp.o
+[ 84%] Linking CXX executable test-reference_access
+[ 84%] Built target test-reference_access
+[ 85%] Building CXX object test/CMakeFiles/test-to_chars.dir/src/unit-to_chars.cpp.o
+[ 86%] Linking CXX executable test-serialization
+[ 86%] Built target test-serialization
+[ 87%] Building CXX object test/CMakeFiles/test-ubjson.dir/src/unit-ubjson.cpp.o
+[ 89%] Linking CXX executable test-to_chars
+[ 89%] Built target test-to_chars
+[ 90%] Building CXX object test/CMakeFiles/test-udt.dir/src/unit-udt.cpp.o
+[ 91%] Linking CXX executable test-testsuites
+[ 91%] Built target test-testsuites
+[ 92%] Building CXX object test/CMakeFiles/test-unicode.dir/src/unit-unicode.cpp.o
+[ 93%] Linking CXX executable test-udt
+[ 93%] Built target test-udt
+[ 95%] Building CXX object test/CMakeFiles/test-wstring.dir/src/unit-wstring.cpp.o
+[ 96%] Linking CXX executable test-unicode
+[ 96%] Built target test-unicode
+[ 97%] Linking CXX executable test-wstring
+[ 97%] Built target test-wstring
+[ 98%] Linking CXX executable test-ubjson
+[ 98%] Built target test-ubjson
+[100%] Linking CXX executable test-regression
+[100%] Built target test-regression

@@ -1,0 +1,16 @@
+/tmp/audit-bundles/pb-008-attempt3/workspace/source/test/src/unit-testsuites.cpp: In function ‘void ____C_A_T_C_H____T_E_S_T____22()’:
+/tmp/audit-bundles/pb-008-attempt3/workspace/source/test/src/unit-testsuites.cpp:389:58: warning: ignoring attributes on template argument ‘int (*)(FILE*)’ [-Wignored-attributes]
+  389 |         std::unique_ptr<std::FILE, decltype(&std::fclose)> f(std::fopen("test/data/json.org/1.json", "r"), &std::fclose);
+      |                                                          ^
+/tmp/audit-bundles/pb-008-attempt3/workspace/source/test/src/unit-testsuites.cpp:396:58: warning: ignoring attributes on template argument ‘int (*)(FILE*)’ [-Wignored-attributes]
+  396 |         std::unique_ptr<std::FILE, decltype(&std::fclose)> f(std::fopen("test/data/json.org/2.json", "r"), &std::fclose);
+      |                                                          ^
+/tmp/audit-bundles/pb-008-attempt3/workspace/source/test/src/unit-testsuites.cpp:403:58: warning: ignoring attributes on template argument ‘int (*)(FILE*)’ [-Wignored-attributes]
+  403 |         std::unique_ptr<std::FILE, decltype(&std::fclose)> f(std::fopen("test/data/json.org/3.json", "r"), &std::fclose);
+      |                                                          ^
+/tmp/audit-bundles/pb-008-attempt3/workspace/source/test/src/unit-testsuites.cpp:410:58: warning: ignoring attributes on template argument ‘int (*)(FILE*)’ [-Wignored-attributes]
+  410 |         std::unique_ptr<std::FILE, decltype(&std::fclose)> f(std::fopen("test/data/json.org/4.json", "r"), &std::fclose);
+      |                                                          ^
+/tmp/audit-bundles/pb-008-attempt3/workspace/source/test/src/unit-testsuites.cpp:417:58: warning: ignoring attributes on template argument ‘int (*)(FILE*)’ [-Wignored-attributes]
+  417 |         std::unique_ptr<std::FILE, decltype(&std::fclose)> f(std::fopen("test/data/json.org/5.json", "r"), &std::fclose);
+      |                                                          ^
